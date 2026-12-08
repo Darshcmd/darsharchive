@@ -40,11 +40,9 @@ Experience:
 Mentors and referees listed:
 - Dr. Ashis Tripathy, Associate Professor, Computer Science, VIT Chennai. The site links a letter of recommendation.
 - Dr. Natarajan B, Associate Professor, Computer Science, VIT Chennai.
-- Dr. Manas Ranjan Prusty, Associate Professor, Computer Science, VIT Chennai.
+- Dr. Manas Ranjan Prusty, Director, Centre for Cyber Physical Systems, VIT Chennai.
 - Dr. Rishikeshan CA, Associate Professor, Computer Science, VIT Chennai.
 - Dr. Suseela S, Associate Professor, Computer Science, VIT Chennai.
-- Prashanth S., Senior Solution Engineer, GDG Jaipur, Google.
-- Paresh Mayani, CEO, GDG Jaipur, SolGuruz.
 - Ashok Saraswat, Computer Science teacher at Maheshwari Public School, Jaipur.
 
 Projects and research:
