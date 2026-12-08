@@ -110,6 +110,7 @@
             name: "Dr. Manas Ranjan Prusty",
             role: "Director, Centre for Cyber Physical Systems",
             organization: "Vellore Institute of Technology, Chennai",
+            image: "/assets/mentors/manas.jpg",
             link: "/LOR_Manas_Sir.pdf",
             action: "View LOR"
         },
@@ -132,6 +133,7 @@
             name: "Dr. Rishikeshan CA",
             role: "Associate Professor, Computer Science",
             organization: "Vellore Institute of Technology, Chennai",
+            image: "/assets/mentors/rishikeshan.jpg",
             link: "#"
         },
         {
@@ -139,18 +141,6 @@
             role: "Associate Professor, Computer Science",
             organization: "Vellore Institute of Technology, Chennai",
             image: "/assets/mentors/suseela.jpg",
-            link: "#"
-        },
-        {
-            name: "Prashanth S.",
-            role: "Senior Solution Engineer, GDG Jaipur",
-            organization: "Google",
-            link: "#"
-        },
-        {
-            name: "Paresh Mayani",
-            role: "CEO, GDG Jaipur",
-            organization: "SolGuruz®",
             link: "#"
         },
         {
