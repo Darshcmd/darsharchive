@@ -40,7 +40,7 @@ Experience:
 Mentors and referees listed:
 - Dr. Ashis Tripathy, Associate Professor, Computer Science, VIT Chennai. The site links a letter of recommendation.
 - Dr. Natarajan B, Associate Professor, Computer Science, VIT Chennai.
-- Dr. Manas Ranjan Prusty, Director, Centre for Cyber Physical Systems, VIT Chennai.
+- Dr. Manas Ranjan Prusty, Director, Centre for Cyber Physical Systems, VIT Chennai. The site links a letter of recommendation.
 - Dr. Rishikeshan CA, Associate Professor, Computer Science, VIT Chennai.
 - Dr. Suseela S, Associate Professor, Computer Science, VIT Chennai.
 - Ashok Saraswat, Computer Science teacher at Maheshwari Public School, Jaipur.
