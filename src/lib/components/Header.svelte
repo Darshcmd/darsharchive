@@ -4,14 +4,31 @@
     import { locale } from "svelte-i18n";
     import { onMount } from "svelte";
     // Images
-    import DarshFaceImg from "$lib/assets/images/icon.png";
     import YoutubeIcon from "$lib/assets/svg/youtube.svg";
     import GithubIcon from "$lib/assets/svg/github-142-svgrepo-com.svg";
     import EmailIcon from "$lib/assets/svg/at-svgrepo-com.svg";
 
     let userLocale = $state(getLocale());
+    let theme: "light" | "dark" = $state("dark");
+    let palette: "pink" | "amber" | "green" | "mono" = $state("pink");
+
+    function applyTheme(key: "theme" | "palette", value: string) {
+        const root = document.documentElement;
+        root.classList.add("theme-switching");
+        root.dataset[key] = value;
+        localStorage.setItem(key, value);
+        setTimeout(() => root.classList.remove("theme-switching"), 400);
+    }
+
+    function toggleTheme() {
+        theme = theme === "dark" ? "light" : "dark";
+        applyTheme("theme", theme);
+    }
 
     onMount(() => {
+        theme = document.documentElement.dataset.theme === "light" ? "light" : "dark";
+        const savedPalette = document.documentElement.dataset.palette;
+        palette = savedPalette === "amber" || savedPalette === "green" || savedPalette === "mono" ? savedPalette : "pink";
         const savedLocale = localStorage.getItem("locale");
         if (savedLocale) {
             locale.set(savedLocale);
@@ -39,7 +56,7 @@
 
 <header>
     <a href={resolve("/")} class="titlebar">
-        <img class="titlebar-image" src={DarshFaceImg} alt="" />
+        <svg class="titlebar-image" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h14v1h-14zM1 2h1v1h-1zM14 2h1v1h-1zM1 3h1v1h-1zM3 3h5v1h-5zM14 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM9 5h1v1h-1zM14 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM9 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM9 7h1v1h-1zM14 7h1v1h-1zM1 8h1v1h-1zM3 8h1v1h-1zM8 8h1v1h-1zM14 8h1v1h-1zM1 9h1v1h-1zM3 9h5v1h-5zM11 9h2v1h-2zM14 9h1v1h-1zM1 10h1v1h-1zM14 10h1v1h-1zM1 11h14v1h-14zM6 12h4v1h-4zM4 13h8v1h-8z" /></svg>
         <h2 class="subtitle">Darsh</h2>
     </a>
 
@@ -64,6 +81,37 @@
                 alt=""
             />
         </a>
+
+        <button
+            class="theme-toggle"
+            onclick={toggleTheme}
+            aria-label={theme === "dark" ? "switch to light mode" : "switch to dark mode"}
+            title={theme === "dark" ? "light mode" : "dark mode"}
+        >
+            {#if theme === "dark"}
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M7 0h2v3H7zM7 13h2v3H7zM0 7h3v2H0zM13 7h3v2h-3zM2 2h2v2H2zM12 2h2v2h-2zM2 12h2v2H2zM12 12h2v2h-2zM5 5h6v6H5z" />
+                </svg>
+            {:else}
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M6 1h4v1h2v1h1v2h-3V4H8v1H7v2H6v2h1v2h1v1h2v-1h3v2h-1v1h-2v1H6v-1H4v-1H3v-1H2V9H1V7h1V5h1V4h1V3h2z" />
+                </svg>
+            {/if}
+        </button>
+
+        <select
+            name="palette"
+            class="lang-selector"
+            aria-label="colour theme"
+            title="colour theme"
+            bind:value={palette}
+            onchange={() => applyTheme("palette", palette)}
+        >
+            <option value="pink">pink</option>
+            <option value="amber">amber</option>
+            <option value="green">green</option>
+            <option value="mono">mono</option>
+        </select>
 
         <select
             name="lang"
@@ -127,6 +175,14 @@
     .titlebar-image {
         height: 100%;
     }
+    .titlebar-image {
+        aspect-ratio: 1;
+        fill: var(--color-border);
+        shape-rendering: crispEdges;
+    }
+    .titlebar:hover .titlebar-image {
+        fill: var(--color-accent);
+    }
 
     .social-link {
         display: grid;
@@ -134,12 +190,26 @@
         height: 1.3em;
     }
     .social-link-img {
-        filter: brightness(0) saturate(100%) invert(83%) sepia(17%)
-            saturate(1115%) hue-rotate(225deg) brightness(91%) contrast(89%);
+        filter: var(--icon-filter);
     }
     .social a:hover .social-link-img {
-        filter: brightness(0) saturate(100%) invert(72%) sepia(17%)
-            saturate(1253%) hue-rotate(295deg) brightness(91%) contrast(85%);
+        filter: var(--icon-filter-hover);
+    }
+
+    .theme-toggle {
+        display: grid;
+        place-content: center;
+        height: 1.3em;
+        width: 1.3em;
+    }
+    .theme-toggle svg {
+        width: 100%;
+        height: 100%;
+        fill: var(--color-border);
+        shape-rendering: crispEdges;
+    }
+    .theme-toggle:hover svg {
+        fill: var(--color-accent);
     }
 
     .lang-selector {

@@ -9,16 +9,19 @@
         },
         "home": {
             "greeting": [
-                "Bienvenue chez moi •ᴗ•",
-                "N'hésite pas à explorer ! Commence par les trois lignes en bas à gauche.",
-                "Si vous êtes recruteur : Oui, mon CV est à jour. Et oui, je suis prêt à coder de super projets pour vous !",
-                "Apprendre de nouvelles choses et coder sont mes passions préférées !",
-                "Mes langages favoris ? Le C et Python ! (Et le Svelte, bien sûr).",
-                "J'ai grave l'air d'un PNJ avec ces messages...",
-                "Mon tout premier programme était un petit bot écrit en Python... depuis mon téléphone. La galère !",
-                "Ça te plaît ? Clique sur l'icône de mail pour m'envoyer un petit message.",
-                "J'ai aussi un LinkedIn et un GitHub, si tu veux aller y jeter un œil.",
-                "Je parle anglais, hindi... et ça fait 5 ans que j'apprends le français ! Pas mal, non ?"
+                "Salut, moi c'est Darsh. Pose-moi des questions sur mon travail.",
+                "J'étudie l'informatique, spécialité IA et robotique, à VIT Chennai.",
+                "Mon dernier projet, c'est Peeka : un prompteur qui se loge dans l'encoche du MacBook.",
+                "Cet été, j'ai fait de la recherche en IA au CCPS, sur la vitesse des glaciers vue par satellite.",
+                "Avant ça, j'étais stagiaire au BSERC, IIT Madras, sur les drones et la technologie spatiale.",
+                "J'ai aussi construit un bras robotique qui imite les mouvements de ta main.",
+                "Si tu recrutes, je suis ouvert aux stages et aux projets de recherche.",
+                "Tu ne sais pas par où commencer ? Demande-moi mes projets.",
+                "Le plus simple pour me contacter, c'est par mail. L'icône est en haut.",
+                "Mon CV est dans les cartes en bas.",
+                "Je parle anglais, hindi et français. Le site aussi.",
+                "Tu peux changer les couleurs en haut : rose, ambre, vert ou mono, en clair ou en sombre.",
+                "Clique ici pour un autre message, ou écris une question en dessous."
             ],
             "links": {
                 "about": "À propos",

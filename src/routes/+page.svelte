@@ -5,7 +5,7 @@
     import Separator from "$lib/components/Separator.svelte";
     import Card from "$lib/components/index/Card.svelte";
     // Images
-    import KimuGithubImg from "$lib/assets/images/darshmain.webp?enhanced";
+    import KimuGithubImg from "$lib/assets/images/darshavatar.png?enhanced";
     import { getAnswer } from "$lib/chatEngine";
 
     const messages: string[] = $i18nJson("page.home.greeting") as string[];
@@ -63,7 +63,7 @@
         stopAutoRotate();
         isLoading = true;
         isChatMode = true;
-        answer = "Searching the archive...";
+        answer = "...";
 
         // Use a brief delay to show the loading state, then answer instantly
         setTimeout(() => {

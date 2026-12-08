@@ -31,6 +31,98 @@
 
     const projects: ProjectEntry[] = [
         {
+            category: "Projects",
+            title: "Peeka - AI Teleprompter & Meeting Assistant for macOS",
+            description:
+                "Product (50+ downloads) · Swift · SwiftUI · Core Audio · LLMs",
+            image: "/assets/projects/peeka.jpg",
+            mainLink: "https://usepeeka.pages.dev",
+            links: [
+                {
+                    label: "Live",
+                    href: "https://usepeeka.pages.dev",
+                },
+            ],
+        },
+        {
+            category: "Research Paper",
+            title: "AI-Based Railway Crack & Obstacle Detection System",
+            description:
+                "Patent · YOLO · OpenCV · Multi-Sensor Embedded",
+            image: "/assets/projects/railway.jpg",
+            mainLink: "https://github.com/Darshcmd/Railway",
+            links: [
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/Railway",
+                },
+            ],
+        },
+        {
+            category: "Projects",
+            title: "Personalized Braille Learning System",
+            description:
+                "AI Tutor · Tactile Hardware · Voice Interaction · Spaced Repetition",
+            image: "/assets/projects/braille.jpg",
+            mainLink: "https://braille-steel.vercel.app",
+            links: [
+                {
+                    label: "Live",
+                    href: "https://braille-steel.vercel.app",
+                },
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/Braille",
+                },
+            ],
+        },
+        {
+            category: "Projects",
+            title: "Gesture-Controlled 5-DOF Robotic Arm",
+            description:
+                "Computer Vision · OpenCV · Arduino · PCA9685 · Kinematics",
+            image: "/assets/projects/arm.jpg",
+            mainLink: "https://github.com/Darshcmd/RoboticArm",
+            links: [
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/RoboticArm",
+                },
+            ],
+        },
+        {
+            category: "Projects",
+            title: "PingBot - Self-Hosted AI Gateway",
+            description:
+                "LLM Routing · Agents · Self-Hosted",
+            image: "/assets/projects/pingbot.jpg",
+            mainLink: "https://github.com/Darshcmd/PingBot",
+            links: [
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/PingBot",
+                },
+            ],
+        },
+        {
+            category: "Projects",
+            title: "Better Google Maps - Congestion-Aware Routing",
+            description:
+                "FastAPI · OSMnx · NetworkX · Leaflet · Simulation",
+            image: "/assets/projects/bettermaps.png",
+            mainLink: "https://darshcmd.github.io/BetterGoogleMaps/",
+            links: [
+                {
+                    label: "Live",
+                    href: "https://darshcmd.github.io/BetterGoogleMaps/",
+                },
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/BetterGoogleMaps",
+                },
+            ],
+        },
+        {
             category: "Research Paper",
             title: "Multi-Stage NL to ER Diagram and SQL Generator",
             description:
@@ -407,7 +499,7 @@
     }
 
     .project-link--live {
-        --link-accent: #7cd6b4;
+        --link-accent: var(--live-color);
     }
 
     .project-link--github {

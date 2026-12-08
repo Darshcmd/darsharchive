@@ -1,7 +1,13 @@
 <script lang="ts">
     import { _ } from "svelte-i18n";
     import { resolve } from "$app/paths";
+    import { onMount } from "svelte";
     let isOpen = $state(false);
+
+    // open by default on computers (mouse/trackpad + wide screen), closed on phones
+    onMount(() => {
+        isOpen = matchMedia("(min-width: 768px) and (pointer: fine)").matches;
+    });
 </script>
 
 <div class={`container ${isOpen ? "container--open" : ""}`} id="sidebar">
@@ -120,7 +126,7 @@
     .container.container--open {
         top: auto;
         bottom: 4rem;
-        filter: drop-shadow(0px 0px 20px #000000);
+        filter: drop-shadow(0px 0px 20px var(--shadow-color));
         transition: 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
     }
 

@@ -96,12 +96,28 @@
         }
     ];
 
-    const mentors = [
+    type Mentor = {
+        name: string;
+        role: string;
+        organization: string;
+        image?: string; // local file under static/assets/mentors; initials tile if missing
+        link: string;
+        action?: string;
+    };
+
+    const mentors: Mentor[] = [
+        {
+            name: "Dr. Manas Ranjan Prusty",
+            role: "Director, Centre for Cyber Physical Systems",
+            organization: "Vellore Institute of Technology, Chennai",
+            link: "/LOR_Manas_Sir.pdf",
+            action: "View LOR"
+        },
         {
             name: "Dr. Ashis Tripathy",
             role: "Associate Professor, Computer Science",
             organization: "Vellore Institute of Technology, Chennai",
-            image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAcyh_hQ8PYcx1WjyvxzJqvFm3hnbuvsoHsw&s",
+            image: "/assets/mentors/ashis.jpg",
             link: "/LOR_Ashis_Sir.pdf",
             action: "View LOR"
         },
@@ -109,52 +125,47 @@
             name: "Dr. Natarajan B",
             role: "Associate Professor, Computer Science",
             organization: "Vellore Institute of Technology, Chennai",
-            image: "https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=lW5xp2QAAAAJ&citpid=6",
-            link: "#"
-        },
-        {
-            name: "Dr. Manas Ranjan Prusty",
-            role: "Associate Professor, Computer Science",
-            organization: "Vellore Institute of Technology, Chennai",
-            image: "https://i1.rgstatic.net/ii/profile.image/272535338090517-1441988896383_Q128/Manas-Prusty.jpg",
+            image: "/assets/mentors/natarajan.jpg",
             link: "#"
         },
         {
             name: "Dr. Rishikeshan CA",
             role: "Associate Professor, Computer Science",
             organization: "Vellore Institute of Technology, Chennai",
-            image: "https://i1.rgstatic.net/ii/profile.image/655629551165440-1533325674382_Q128/C-A-Rishikeshan.jpg",
             link: "#"
         },
         {
             name: "Dr. Suseela S",
             role: "Associate Professor, Computer Science",
             organization: "Vellore Institute of Technology, Chennai",
-            image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnGilv2HLwS0EFYVkvhyc2LsyazamCzldDjg&s",
+            image: "/assets/mentors/suseela.jpg",
             link: "#"
         },
         {
             name: "Prashanth S.",
             role: "Senior Solution Engineer, GDG Jaipur",
             organization: "Google",
-            image: "https://media.licdn.com/dms/image/v2/D5603AQEPs_DnGSy5uQ/profile-displayphoto-scale_200_200/B56ZyeCOauGoAY-/0/1772177911816?e=2147483647&v=beta&t=hpk5o38O26d_PIIwZcyva1Pd1jLd87CveqmVKKTR-Io",
             link: "#"
         },
         {
             name: "Paresh Mayani",
             role: "CEO, GDG Jaipur",
             organization: "SolGuruz®",
-            image: "https://media.licdn.com/dms/image/v2/D4D03AQH3IPgAVzOxbQ/profile-displayphoto-shrink_200_200/B4DZOm90mbG4AY-/0/1733673045001?e=2147483647&v=beta&t=ewzfqia8VdM-9yqBGyeLirvK-lyi81eLBXVojokJzPU",
             link: "#"
         },
         {
             name: "Ashok Saraswat",
             role: "Computer Science teacher at Highschool",
             organization: "Maheshwari Public School, Jaipur",
-            image: "https://media.licdn.com/dms/image/v2/D4D03AQHm_EDhA6WNpw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1691164232467?e=2147483647&v=beta&t=O5Vq6XrvbG2LT99Dv4gOEZB2oRDYOjisFN1UQjntMiI",
+            image: "/assets/mentors/ashok.jpg",
             link: "#"
         }
     ];
+
+    // images that failed to load fall back to the initials tile
+    let failed: Record<string, boolean> = $state({});
+    const initials = (name: string) =>
+        name.replace(/^Dr\.\s*/, "").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
 </script>
 
 <svelte:head>
@@ -196,11 +207,18 @@
     <div class="mentor-list">
         {#each mentors as mentor}
             <a class="mentor-card" href={mentor.link}>
-                <img
-                    class="mentor-card__img"
-                    src={mentor.image.startsWith('/') ? base + mentor.image : mentor.image}
-                    alt={mentor.name}
-                />
+                {#if mentor.image && !failed[mentor.name]}
+                    <img
+                        class="mentor-card__img"
+                        src={base + mentor.image}
+                        alt={mentor.name}
+                        onerror={() => (failed[mentor.name] = true)}
+                    />
+                {:else}
+                    <div class="mentor-card__img mentor-card__initials" aria-hidden="true">
+                        {initials(mentor.name)}
+                    </div>
+                {/if}
 
                 <div class="mentor-card__info">
                     <div class="mentor-card__top">
@@ -261,6 +279,16 @@
         aspect-ratio: 1 / 1;
         object-fit: cover;
         background-color: var(--color-bg);
+    }
+
+    .mentor-card__initials {
+        display: grid;
+        place-content: center;
+        border: var(--border-width) solid var(--color-border);
+        color: var(--color-border);
+        font-family: "Chicago 12", "departure-mono", monospace;
+        font-size: clamp(1.2rem, 3vw, 2rem);
+        letter-spacing: 0.05em;
     }
 
     .experience-card__info,

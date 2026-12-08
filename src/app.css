@@ -1,5 +1,6 @@
 /* GLOBALS */
 :root {
+    /* PINK DARK — the original archive look (default) */
     --color-bg: #31203a;
     --color-dark: #130f14;
     --color-fg: #fcfcfc;
@@ -18,6 +19,167 @@
     --sidebar-width: 10rem;
 
     --border-width: 0.15rem;
+
+    --icon-filter: brightness(0) saturate(100%) invert(83%) sepia(17%)
+        saturate(1115%) hue-rotate(225deg) brightness(91%) contrast(89%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(72%) sepia(17%)
+        saturate(1253%) hue-rotate(295deg) brightness(91%) contrast(85%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(100%);
+    --shadow-color: #000000;
+    --scanline-color: #0000001d;
+    --polka-opacity: 0.3;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23904ba5' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #7cd6b4;
+    color-scheme: dark;
+}
+
+/* PINK LIGHT — E-Ink paper (#f2f2ec) tinted with the pink phosphor, deep plum ink */
+:root[data-theme="light"] {
+    --color-bg: #ebe2e9;
+    --color-dark: #e6d4e7;
+    --color-fg: #39293e;
+    --color-accent: #7c4656;
+    --color-border: #72537c;
+    --color-warning: #72537c22;
+
+    --icon-filter: brightness(0) saturate(100%) invert(36%) sepia(15%) saturate(1184%) hue-rotate(240deg) brightness(90%) contrast(85%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(30%) sepia(36%) saturate(677%) hue-rotate(291deg) brightness(88%) contrast(82%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(14%) sepia(6%) saturate(3289%) hue-rotate(241deg) brightness(97%) contrast(88%);
+    --shadow-color: #39293e44;
+    --scanline-color: #39293e10;
+    --polka-opacity: 0.18;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2372537c' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #7c4656;
+    color-scheme: light;
+}
+
+/* AMBER DARK — P3 phosphor (#ffb000, ~602nm). Glass is the phosphor at 7% over black,
+   as in cool-retro-term; every colour is a shade of the one phosphor */
+:root[data-palette="amber"] {
+    --color-bg: #120c00;
+    --color-dark: #060400;
+    --color-fg: #ffbe2e;
+    --color-accent: #ffdb8c;
+    --color-border: #d19000;
+    --color-warning: #ffb00033;
+
+    --icon-filter: brightness(0) saturate(100%) invert(62%) sepia(10%) saturate(5330%) hue-rotate(8deg) brightness(91%) contrast(100%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(88%) sepia(10%) saturate(1776%) hue-rotate(337deg) brightness(102%) contrast(103%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(89%) sepia(12%) saturate(4706%) hue-rotate(332deg) brightness(102%) contrast(103%);
+    --shadow-color: #000000;
+    --scanline-color: #0000001d;
+    --polka-opacity: 0.22;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23996a00' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #ffdb8c;
+    color-scheme: dark;
+}
+
+/* AMBER LIGHT — E-Ink paper tinted amber, dark amber ink */
+:root[data-palette="amber"][data-theme="light"] {
+    --color-bg: #f4e7c4;
+    --color-dark: #f6dda0;
+    --color-fg: #422e00;
+    --color-accent: #983d00;
+    --color-border: #825a00;
+    --color-warning: #825a0022;
+
+    --icon-filter: brightness(0) saturate(100%) invert(28%) sepia(90%) saturate(947%) hue-rotate(20deg) brightness(100%) contrast(100%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(22%) sepia(97%) saturate(1450%) hue-rotate(11deg) brightness(98%) contrast(102%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(13%) sepia(63%) saturate(2880%) hue-rotate(42deg) brightness(93%) contrast(100%);
+    --shadow-color: #422e0044;
+    --scanline-color: #422e0010;
+    --polka-opacity: 0.18;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23825a00' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #983d00;
+    color-scheme: light;
+}
+
+/* GREEN DARK — Apple ][ P1 phosphor (#4dff6b, ~525nm) on green-tinted glass */
+:root[data-palette="green"] {
+    --color-bg: #051207;
+    --color-dark: #020603;
+    --color-fg: #6dff86;
+    --color-accent: #afffbc;
+    --color-border: #3fd158;
+    --color-warning: #4dff6b33;
+
+    --icon-filter: brightness(0) saturate(100%) invert(63%) sepia(85%) saturate(406%) hue-rotate(76deg) brightness(94%) contrast(85%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(87%) sepia(12%) saturate(1066%) hue-rotate(71deg) brightness(109%) contrast(101%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(99%) sepia(72%) saturate(1303%) hue-rotate(55deg) brightness(98%) contrast(112%);
+    --shadow-color: #000000;
+    --scanline-color: #0000001d;
+    --polka-opacity: 0.22;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232e9940' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #afffbc;
+    color-scheme: dark;
+}
+
+/* GREEN LIGHT — E-Ink paper tinted green, forest ink */
+:root[data-palette="green"][data-theme="light"] {
+    --color-bg: #d6f4d6;
+    --color-dark: #bdf6c3;
+    --color-fg: #13401b;
+    --color-accent: #006c51;
+    --color-border: #237531;
+    --color-warning: #23753122;
+
+    --icon-filter: brightness(0) saturate(100%) invert(34%) sepia(87%) saturate(473%) hue-rotate(79deg) brightness(85%) contrast(80%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(15%) sepia(92%) saturate(3715%) hue-rotate(163deg) brightness(91%) contrast(100%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(17%) sepia(27%) saturate(1686%) hue-rotate(82deg) brightness(88%) contrast(87%);
+    --shadow-color: #13401b44;
+    --scanline-color: #13401b10;
+    --polka-opacity: 0.18;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23237531' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #006c51;
+    color-scheme: light;
+}
+
+/* MONO DARK (black mode) — P4 "page white" phosphor on true black glass */
+:root[data-palette="mono"] {
+    --color-bg: #0a0a0a;
+    --color-dark: #000000;
+    --color-fg: #f2f2f2;
+    --color-accent: #ffffff;
+    --color-border: #bdbdbd;
+    --color-warning: #ffffff1f;
+
+    --icon-filter: brightness(0) saturate(100%) invert(74%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(100%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(95%);
+    --shadow-color: #000000;
+    --scanline-color: #ffffff0a;
+    --polka-opacity: 0.2;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%238a8a8a' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #ffffff;
+    color-scheme: dark;
+}
+
+/* MONO LIGHT (white mode) — plain white page, near-black ink */
+:root[data-palette="mono"][data-theme="light"] {
+    --color-bg: #ffffff;
+    --color-dark: #ececec;
+    --color-fg: #111111;
+    --color-accent: #000000;
+    --color-border: #4a4a4a;
+    --color-warning: #00000014;
+
+    --icon-filter: brightness(0) saturate(100%) invert(29%);
+    --icon-filter-hover: brightness(0) saturate(100%) invert(0%);
+    --icon-mono-filter: brightness(0) saturate(100%) invert(7%);
+    --shadow-color: #00000033;
+    --scanline-color: #0000000c;
+    --polka-opacity: 0.15;
+    --polka-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234a4a4a' %3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    --live-color: #000000;
+    color-scheme: light;
+}
+
+/* smooth switch between themes */
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+    transition: background-color 0.35s ease, color 0.35s ease,
+        border-color 0.35s ease, filter 0.35s ease !important;
 }
 
 * {

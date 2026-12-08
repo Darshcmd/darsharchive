@@ -32,6 +32,20 @@
     <meta property="twitter:image:height" content="620" />
     <meta property="twitter:image:width" content="1200" />
 
+    <!-- THEME: set before paint so there's no flash -->
+    <script>
+        try {
+            var t = localStorage.getItem("theme");
+            if (t !== "light" && t !== "dark") {
+                t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            }
+            document.documentElement.dataset.theme = t;
+            var p = localStorage.getItem("palette");
+            if (p === "crt") p = "amber";
+            document.documentElement.dataset.palette = p === "amber" || p === "green" || p === "mono" ? p : "pink";
+        } catch (e) {}
+    </script>
+
     %sveltekit.head%
 
 <script

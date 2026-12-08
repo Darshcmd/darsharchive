@@ -77,7 +77,7 @@
 		width: 100%;
 	}
 	.container__img .svg-icon {
-		filter: brightness(0) saturate(100%) invert(100%);
+		filter: var(--icon-mono-filter);
 		height: 100%;
 		width: 100%;
 	}
