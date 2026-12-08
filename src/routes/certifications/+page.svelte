@@ -65,7 +65,7 @@
 </script>
 
 <svelte:head>
-    <title>{$_("page.certifications.title")}</title>
+    <title>{$_("page.certifications.title")} · Darsh Soni</title>
 </svelte:head>
 
 <h1 class="title">{$_("page.certifications.title")}</h1>

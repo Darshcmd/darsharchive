@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-    <title>{$_("page.contact.title")}</title>
+    <title>{$_("page.contact.title")} · Darsh Soni</title>
 </svelte:head>
 
 <h1 class="title">{$_("page.contact.title")}</h1>

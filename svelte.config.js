@@ -19,7 +19,7 @@ const config = {
               })
             : adapterStatic({
                   pages: "build",
-                  fallback: "index.html",
+                  fallback: "404.html",
               }),
 
         paths: {

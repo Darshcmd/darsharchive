@@ -85,7 +85,8 @@
 </script>
 
 <svelte:head>
-    <title>Darsh Archive</title>
+    <title>Darsh Soni (Darsh) · Portfolio</title>
+    <link rel="prefetch" href="/resume.pdf" />
 </svelte:head>
 
 <h1 class="title">
@@ -100,7 +101,7 @@
             <enhanced:img
                 class="character-img"
                 src={KimuGithubImg}
-                alt="Profile of Darsh"
+                alt="Darsh Soni"
                 loading="lazy"
             />
 

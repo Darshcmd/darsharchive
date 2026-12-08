@@ -159,7 +159,7 @@
 </script>
 
 <svelte:head>
-    <title>Experience</title>
+    <title>Experience · Darsh Soni</title>
 </svelte:head>
 
 <h1 class="title">Experience</h1>

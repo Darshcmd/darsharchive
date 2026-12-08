@@ -26,7 +26,7 @@
 </script>
 
 <svelte:head>
-    <title>{$_("page.about.title")}</title>
+    <title>{$_("page.about.title")} · Darsh Soni</title>
 </svelte:head>
 
 <h1 class="title">{$_("page.about.title")}</h1>

@@ -6,6 +6,7 @@
     import Sidebar from "$lib/components/Sidebar.svelte";
     import { onMount } from "svelte";
     import { goto } from "$app/navigation";
+    import { page } from "$app/state";
     // Images
     import FrameImg from "$lib/assets/images/frame.webp";
     import GuraSpinImg from "$lib/assets/images/4x.webp";
@@ -22,6 +23,10 @@
         }
     });
 </script>
+
+<svelte:head>
+    <link rel="canonical" href={`https://darsh.is-a.dev${page.url.pathname === "/" ? "/" : page.url.pathname.replace(/\/$/, "")}`} />
+</svelte:head>
 
 <div id="app">
     <img src={FrameImg} class="frame" alt="">
