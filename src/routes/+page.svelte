@@ -93,6 +93,10 @@
     <WavyText text="Darsh Archive" />
 </h1>
 
+<p class="intro">
+    I'm Darsh Soni, a computer science student at VIT Chennai. I build AI tools, research projects and hardware, and this is where I keep them.
+</p>
+
 <Separator />
 
 <div class="container">
@@ -394,5 +398,13 @@
         .cards-container {
             grid-template-columns: 1fr;
         }
+    }
+
+    .intro {
+        max-width: 60ch;
+        margin: 0 auto var(--padding-m);
+        text-align: center;
+        color: var(--color-fg);
+        opacity: 0.85;
     }
 </style>
