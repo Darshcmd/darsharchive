@@ -13,6 +13,7 @@
 
     type ProjectEntry = {
         category: Exclude<Category, "All">;
+        alsoIn?: Exclude<Category, "All">[];
         title: string;
         description: string;
         image: string;
@@ -32,6 +33,20 @@
     const projects: ProjectEntry[] = [
         {
             category: "Projects",
+            title: "IHateResume - Free Job Search Tools, No Sign-Up",
+            description:
+                "Product (10k+ visitors in 3 days) · 119 tools · Runs fully in the browser · No uploads",
+            image: "/assets/projects/ihateresume.jpg",
+            mainLink: "https://ihateresume.net",
+            links: [
+                {
+                    label: "Live",
+                    href: "https://ihateresume.net",
+                },
+            ],
+        },
+        {
+            category: "Projects",
             title: "Peeka - AI Teleprompter & Meeting Assistant for macOS",
             description:
                 "Product (50+ downloads) · Swift · SwiftUI · Core Audio · LLMs",
@@ -41,6 +56,24 @@
                 {
                     label: "Live",
                     href: "https://usepeeka.pages.dev",
+                },
+            ],
+        },
+        {
+            category: "Projects",
+            title: "PingBot - All My AI Accounts Behind One Door",
+            description:
+                "Cloud AI Gateway · Agents · WhatsApp · Costs ₹0 to run",
+            image: "/assets/projects/pingbot.jpg",
+            mainLink: "https://dev.to/darshsoni/i-put-every-ai-account-i-own-behind-one-door-it-costs-me-nothing-172k",
+            links: [
+                {
+                    label: "DEV",
+                    href: "https://dev.to/darshsoni/i-put-every-ai-account-i-own-behind-one-door-it-costs-me-nothing-172k",
+                },
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/PingBot",
                 },
             ],
         },
@@ -60,6 +93,7 @@
         },
         {
             category: "Projects",
+            alsoIn: ["Research Paper"],
             title: "Personalized Braille Learning System",
             description:
                 "AI Tutor · Tactile Hardware · Voice Interaction · Spaced Repetition",
@@ -87,20 +121,6 @@
                 {
                     label: "GitHub",
                     href: "https://github.com/Darshcmd/RoboticArm",
-                },
-            ],
-        },
-        {
-            category: "Projects",
-            title: "PingBot - Self-Hosted AI Gateway",
-            description:
-                "LLM Routing · Agents · Self-Hosted",
-            image: "/assets/projects/pingbot.jpg",
-            mainLink: "https://github.com/Darshcmd/PingBot",
-            links: [
-                {
-                    label: "GitHub",
-                    href: "https://github.com/Darshcmd/PingBot",
                 },
             ],
         },
@@ -258,7 +278,7 @@
     const filteredProjects = $derived(
         selectedCategory === "All"
             ? projects
-            : projects.filter((project) => project.category === selectedCategory),
+            : projects.filter((project) => project.category === selectedCategory || project.alsoIn?.includes(selectedCategory)),
     );
 </script>
 
