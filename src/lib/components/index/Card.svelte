@@ -9,7 +9,7 @@
     const { name, icon, link, newtab }: Props = $props();
 </script>
 
-<a href={link} class="container" target={newtab ? "_blank" : ""}>
+<a href={link} class="container" target={newtab ? "_blank" : undefined} rel={newtab ? "noopener" : undefined} data-sveltekit-reload={newtab ? true : undefined}>
     {#if icon}
         <svg
             class="container__icon"

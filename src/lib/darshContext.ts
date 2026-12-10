@@ -78,6 +78,6 @@ Contact:
 - LinkedIn: https://www.linkedin.com/in/darshsoni04.
 - GitHub: https://github.com/Darshcmd.
 - YouTube: https://www.youtube.com/@dxrsh.
-- Medium: https://medium.com/@soni.darsh2004.
+- DEV (blog): https://dev.to/darshsoni.
 - X: https://x.com/arre_darsh.
 `;

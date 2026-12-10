@@ -17,7 +17,7 @@
 	<Social socialApp={"LinkedIn"} name={"LinkedIn"} linkText={"profile"} link={"https://www.linkedin.com/in/darshsoni04"} />
 	<Social socialApp={"GitHub"} name={"GitHub"} linkText={"repo"} link={"https://github.com/Darshcmd"} />
 	<Social socialApp={"YouTube"} name={"YouTube"} linkText={"channel"} link={"https://www.youtube.com/@dxrsh"} />
-	<Social socialApp={"Medium"} name={"Medium"} linkText={"blogs (soon)"} link={"https://medium.com/@soni.darsh2004"} />
+	<Social socialApp={"DEV"} name={"DEV"} linkText={"blogs"} link={"https://dev.to/darshsoni"} />
 	<Social socialApp={"X"} name={"X"} linkText={"twitter"} link={"https://x.com/arre_darsh"} />
 </div>
 
