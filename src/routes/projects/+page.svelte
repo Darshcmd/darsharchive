@@ -78,20 +78,6 @@
             ],
         },
         {
-            category: "Research Paper",
-            title: "AI-Based Railway Crack & Obstacle Detection System",
-            description:
-                "Patent · YOLO · OpenCV · Multi-Sensor Embedded",
-            image: "/assets/projects/railway.jpg",
-            mainLink: "https://github.com/Darshcmd/Railway",
-            links: [
-                {
-                    label: "GitHub",
-                    href: "https://github.com/Darshcmd/Railway",
-                },
-            ],
-        },
-        {
             category: "Projects",
             alsoIn: ["Research Paper"],
             title: "Personalized Braille Learning System",
@@ -101,12 +87,52 @@
             mainLink: "https://braille-steel.vercel.app",
             links: [
                 {
+                    label: "YouTube",
+                    href: "https://youtu.be/glY3Zs2khNY",
+                },
+                {
                     label: "Live",
                     href: "https://braille-steel.vercel.app",
                 },
                 {
                     label: "GitHub",
                     href: "https://github.com/Darshcmd/Braille",
+                },
+            ],
+        },
+        {
+            category: "Research Paper",
+            title: "GloveCare - AI Carpal Tunnel Rehabilitation & Monitoring Glove",
+            description:
+                "Arduino · Sensor Glove · Python ML · Rehab Dashboard",
+            image: "/assets/projects/glovecare.jpg",
+            mainLink: "https://youtu.be/yCNV12_UVUA",
+            links: [
+                {
+                    label: "YouTube",
+                    href: "https://youtu.be/yCNV12_UVUA",
+                },
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/glove",
+                },
+            ],
+        },
+        {
+            category: "Research Paper",
+            title: "AI-Based Railway Crack & Obstacle Detection System",
+            description:
+                "Patent · YOLO · OpenCV · Multi-Sensor Embedded",
+            image: "/assets/projects/railway.jpg",
+            mainLink: "https://github.com/Darshcmd/Railway",
+            links: [
+                {
+                    label: "YouTube",
+                    href: "https://youtu.be/V3Xvfi5Uw5U",
+                },
+                {
+                    label: "GitHub",
+                    href: "https://github.com/Darshcmd/Railway",
                 },
             ],
         },
