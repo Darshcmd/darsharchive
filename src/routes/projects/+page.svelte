@@ -72,6 +72,10 @@
                     href: "https://dev.to/darshsoni/i-put-every-ai-account-i-own-behind-one-door-it-costs-me-nothing-172k",
                 },
                 {
+                    label: "Live",
+                    href: "https://pingbot.pages.dev",
+                },
+                {
                     label: "GitHub",
                     href: "https://github.com/Darshcmd/PingBot",
                 },

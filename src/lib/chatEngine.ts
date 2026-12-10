@@ -200,7 +200,7 @@ const intents: Intent[] = [
         id: "pingbot",
         match: ["pingbot", "ping bot", "gateway", "llm routing", "self hosted", "selfhosted"],
         weight: 3,
-        replies: ["PingBot is a self-hosted AI gateway. It routes requests between different LLMs and runs agents on your own machine."],
+        replies: ["PingBot puts all my AI accounts behind one door. It runs in the cloud for free, routes between models, runs agents and I can ping it on WhatsApp. It's at pingbot.pages.dev"],
     },
     {
         id: "maps",
