@@ -87,7 +87,7 @@ const intents: Intent[] = [
         match: ["help", "what can i ask", "what can you do", "options", "menu", "commands", "what do you know"],
         weight: 2,
         replies: [
-            "You can ask me about my projects (Peeka, the robot arm, the Braille system), my internships, research, skills, hackathons, or how to contact me.",
+            "You can ask me about my projects (IHateResume, Peeka, PingBot, the Braille system), my internships, research, skills, hackathons, or how to contact me.",
             "Try something like \"What have you built?\", \"Tell me about Peeka\" or \"Are you open to work?\"",
         ],
     },
@@ -98,7 +98,7 @@ const intents: Intent[] = [
         match: ["about", "about you", "about yourself", "who is darsh", "tell me about yourself", "introduce", "bio", "background", "yourself"],
         replies: [
             "I'm Darsh, a CSE student at VIT Chennai specialising in AI and Robotics. I like building things end to end, from research models to hardware to apps people actually use.",
-            "I'm from Jaipur and study AI and Robotics at VIT Chennai. Most of my time goes into research, robotics and side projects like Peeka.",
+            "I'm from Jaipur and study AI and Robotics at VIT Chennai. Most of my time goes into research, robotics and side projects like IHateResume and Peeka.",
         ],
         more: [
             "Outside of projects, I founded the Scientific Paper Society at VIT Chennai, led the French Club, did design for the Animation Club, and was a Google Student Ambassador.",
@@ -141,8 +141,8 @@ const intents: Intent[] = [
         id: "projects",
         match: ["project", "projects", "built", "build", "made", "portfolio", "what have you built", "what did you build", "github", "repo", "repos"],
         replies: [
-            "My main recent ones are Peeka (a teleprompter app for macOS), a railway crack detection system that's part of a patent, a Braille learning system, and a gesture-controlled robot arm. Ask about any of them.",
-            "Lately: Peeka, PingBot, Better Google Maps, a robot arm, a Braille tutor and a railway safety system. Which one do you want to hear about?",
+            "My main recent ones are IHateResume (119 free resume tools), Peeka (a teleprompter app for macOS), PingBot (all my AI accounts in one place), a Braille learning system, GloveCare and a railway crack detection system. Ask about any of them.",
+            "Lately: IHateResume, Peeka, PingBot, a Braille tutor, a rehab glove, a railway safety system and a robot arm. Which one do you want to hear about?",
         ],
         more: [
             "Older ones include an NL to ER diagram and SQL generator, Oasis, Saheli, a mess management system for VIT, a Cessna 210 model in OpenVSP, a LAN chat app, a port scanner and Tetris.",
@@ -156,6 +156,26 @@ const intents: Intent[] = [
         replies: [
             "Probably Peeka. I built it to fix a problem I had myself, and it ended up as a real app with 50+ downloads.",
         ],
+    },
+    {
+        id: "ihateresume",
+        match: ["ihateresume", "i hate resume", "i hate resumes", "hate resume", "ats", "resume tool", "resume tools", "resume website", "resume site", "resume scanner", "resume builder", "resume checker", "job search tools"],
+        weight: 5,
+        replies: [
+            "IHateResume is a site with 119 free resume and job search tools, like an ATS scanner, a job description matcher and a resume builder. No sign-up, and your resume never leaves your browser. It got 10k+ visitors in 3 days. It's at ihateresume.net",
+        ],
+        more: [
+            "It's built with React and TypeScript and has no backend, so nothing gets uploaded. The resume rules are backed by 114 cited sources, and the builder has 30 templates.",
+        ],
+    },
+    {
+        id: "glovecare",
+        match: ["glovecare", "glove care", "glove", "carpal tunnel", "rehab", "rehabilitation"],
+        weight: 3,
+        replies: [
+            "GloveCare is a smart glove for carpal tunnel rehab. It has sensors on an Arduino, a machine learning model in Python and a dashboard for monitoring. There's a video at youtu.be/yCNV12_UVUA",
+        ],
+        more: ["The code is on GitHub: github.com/Darshcmd/glove"],
     },
     {
         id: "peeka",
@@ -176,7 +196,7 @@ const intents: Intent[] = [
         replies: [
             "It's a railway safety prototype that detects cracks and obstacles on tracks in real time. It uses MPU6050, IR and ultrasonic sensors, plus OpenCV and YOLO for the camera side. It's part of a patent application we filed.",
         ],
-        more: ["The vision model also classifies what kind of obstacle it sees. There's a demo on YouTube and the code is on GitHub."],
+        more: ["The vision model also classifies what kind of obstacle it sees. There's a demo at youtu.be/V3Xvfi5Uw5U and the code is on GitHub."],
     },
     {
         id: "braille",
@@ -185,7 +205,7 @@ const intents: Intent[] = [
         replies: [
             "It's a Braille learning system with a tactile board I built on Arduino, plus an AI tutor with voice interaction. It tracks how each student is doing and builds practice around their weak spots. Live at braille-steel.vercel.app",
         ],
-        more: ["Every learner gets their own profile, and practice uses spaced repetition so they don't keep repeating what they already know."],
+        more: ["Every learner gets their own profile, and practice uses spaced repetition so they don't keep repeating what they already know. There's a video at youtu.be/glY3Zs2khNY"],
     },
     {
         id: "arm",
@@ -198,9 +218,10 @@ const intents: Intent[] = [
     },
     {
         id: "pingbot",
-        match: ["pingbot", "ping bot", "gateway", "llm routing", "self hosted", "selfhosted"],
+        match: ["pingbot", "ping bot", "gateway", "llm routing", "ai accounts", "self hosted", "selfhosted"],
         weight: 3,
         replies: ["PingBot puts all my AI accounts behind one door. It runs in the cloud for free, routes between models, runs agents and I can ping it on WhatsApp. It's at pingbot.pages.dev"],
+        more: ["I wrote the whole story on dev.to/darshsoni, and the code is at github.com/Darshcmd/PingBot"],
     },
     {
         id: "maps",
@@ -291,7 +312,7 @@ const intents: Intent[] = [
     {
         id: "research",
         match: ["research", "paper", "papers", "publication", "publications", "journal", "publish"],
-        replies: ["I have a journal paper under review on glacier velocity forecasting, a patent application for the railway system, and the NL to ER/SQL research project. I also started the Scientific Paper Society at VIT Chennai."],
+        replies: ["I have a journal paper under review on glacier velocity forecasting, a patent application for the railway system, and the NL to ER/SQL research project. The Braille system and GloveCare are on the research side too. I also started the Scientific Paper Society at VIT Chennai."],
     },
     {
         id: "gssoc",
@@ -357,8 +378,8 @@ const intents: Intent[] = [
     },
     {
         id: "mentors",
-        match: ["mentor", "mentors", "referee", "reference", "references", "professor", "professors", "recommendation", "lor"],
-        replies: ["A few professors at VIT Chennai have mentored me, and Dr. Ashis Tripathy wrote me a letter of recommendation. The full list is on the About page."],
+        match: ["mentor", "mentors", "referee", "reference", "references", "professor", "professors", "recommendation", "lor", "prusty", "manas", "ashis", "tripathy"],
+        replies: ["A few professors at VIT Chennai have mentored me. Dr. Manas Ranjan Prusty, Director of CCPS, and Dr. Ashis Tripathy both wrote me letters of recommendation. You can read them on the Experience page."],
     },
     {
         id: "resume",
@@ -371,6 +392,12 @@ const intents: Intent[] = [
         match: ["contact", "email", "mail", "reach", "reach out", "linkedin", "dm", "talk to you", "socials", "twitter", "insta"],
         weight: 2,
         replies: ["Email is best: darsh.codes@gmail.com. I'm also on LinkedIn (linkedin.com/in/darshsoni04) and GitHub (github.com/Darshcmd)."],
+    },
+    {
+        id: "blog",
+        match: ["blog", "blogs", "article", "articles", "dev to", "devto", "writing", "medium"],
+        weight: 2,
+        replies: ["I write on DEV: dev.to/darshsoni. The main post there is about how I put all my AI accounts behind one door with PingBot."],
     },
     {
         id: "hire",
