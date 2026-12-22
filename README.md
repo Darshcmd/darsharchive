@@ -36,9 +36,9 @@ pnpm dev
 
 ## Where To Edit Content
 
-<img src="docs/images/01-drawers.png" alt="A black creature on a rolling library ladder files a new project card into the open projects drawer of a cabinet whose drawers read about, experience, projects, certifications and contact." width="100%">
+<img src="docs/images/01-cabinet.png" alt="Engraving of a card-catalogue cabinet labelled src/routes. Five open drawers, about, experience, projects, certifications and contact, each carry the path of their +page.svelte file. A loose home card on top reads +page.svelte." width="100%">
 
-Each Filesystem nav link is one folder in `src/routes`. Experience, projects and certifications are lists typed into that folder's `+page.svelte`.
+Each Filesystem nav link is one folder in `src/routes`. Each pink card is one entry typed into that folder's `+page.svelte`, drawn to count as of December 2026.
 
 - Name and top social icons: `src/lib/components/Header.svelte`
 - Homepage title, character name, and main buttons: `src/routes/+page.svelte`
@@ -79,7 +79,7 @@ The homepage Resume button points directly to `/resume.pdf`. Add the real file a
 
 `src/translations/en.json`, `src/translations/fr.json`, and `src/translations/hi.json`: Labels, homepage greeting text, about text, and route titles.
 
-<img src="docs/images/02-labels.png" alt="A black creature slides a 'Projets' label into the frame under a locked display case. The old 'Projects' label leans on the floor and a Hindi one waits in a box marked translations." width="100%">
+<img src="docs/images/02-labels.png" alt="Three identical framed ammonites, each tagged Python Port Scanner in English. The label under each one changes: Projects, About, Level from en.json, then the French and Hindi strings from fr.json and hi.json." width="100%">
 
 The language picker swaps what is in `src/translations`. Project, experience, and certification entries stay in English.
 
@@ -92,8 +92,6 @@ git add .
 git commit -m "add umami analytics"
 git push
 
-<img src="docs/images/03-dumbwaiter.png" alt="A black creature hauls a rope labelled push to main, lifting a crate labelled Actions build in a dumbwaiter up to the live site gallery. A second build crate, the local copy, stays on the floor." width="100%">
+<img src="docs/images/03-deploy.png" alt="Four archive objects on a shelf, joined by arrows: a drawer marked main, a screw press marked pnpm build, a box marked ./build, and the framed Darsh Archive home page. They stand for push, build, upload and deploy, the last three run by GitHub Actions." width="100%">
 
-Pushing to `main` makes GitHub Actions run its own `pnpm build` and publish that to GitHub Pages. Your local `build` folder is never uploaded.
-
-Illustrations in the style of [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) by Ian (MIT).
+Pushing to `main` makes GitHub Actions run its own `pnpm build` and publish that to GitHub Pages. Your local `build` folder is never uploaded. Schematic: checkout and setup steps are left out.
