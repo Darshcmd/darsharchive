@@ -94,4 +94,6 @@ git push
 
 <img src="docs/images/03-deploy.png" alt="Four archive objects on a shelf, joined by arrows: a drawer marked main, a screw press marked pnpm build, a box marked ./build, and the framed Darsh Archive home page. They stand for push, build, upload and deploy, the last three run by GitHub Actions." width="100%">
 
-Pushing to `main` makes GitHub Actions run its own `pnpm build` and publish that to GitHub Pages. Your local `build` folder is never uploaded. Schematic: checkout and setup steps are left out.
+Pushing to `main` makes Vercel build the site and publish it at https://darsh-archive.vercel.app. Your local `build` folder is never uploaded. The picture shows the earlier setup, where GitHub Actions did this.
+
+GitHub Pages now only serves the two files in `pages/`, which forward https://darsh.is-a.dev to the new portfolio.

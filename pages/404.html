@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darsh Soni</title>
+<script>
+// Links to pages of the old portfolio go on working there; everything else belongs to the new one.
+var p = location.pathname, old = /^\/(about|experience|projects|certifications|contact)(\.html)?\/?$|^\/(resume|LOR_\w+)\.pdf$|^\/(_app|assets)\/|^\/og\.jpg$/.test(p);
+location.replace((old ? 'https://darsh-archive.vercel.app' : 'https://darsh-xp.vercel.app') + p + location.search + location.hash);
+</script>
+<style>html{background:#14100d;color:#eadfce;font:16px system-ui}body{margin:20vh auto;text-align:center}a{color:inherit}</style>
+</head>
+<body><p><a href="https://darsh-xp.vercel.app/">New portfolio</a></p><p><a href="https://darsh-archive.vercel.app/">Old portfolio</a></p></body>
+</html>
