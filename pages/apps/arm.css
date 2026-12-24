@@ -1,0 +1,13 @@
+.app-arm { container: arm / inline-size; display: flex; flex-direction: column; height: 100%; background: #ece9d8; outline: 0; }
+.arm-main { flex: 1; min-height: 0; display: flex; }
+.arm-view { position: relative; flex: 1; min-width: 0; min-height: 0; border: 1px solid #7f9db9; margin: 4px 0 4px 4px; overflow: hidden; }
+.arm-cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; outline: 0; }
+.arm-cv:focus-visible { box-shadow: inset 0 0 0 2px #f8b636; }
+.arm-hint { position: absolute; left: 8px; top: 8px; right: 8px; width: fit-content; margin: 0; padding: 4px 8px; background: #ffffe1; border: 1px solid #000; font-size: 11px; line-height: 1.35; pointer-events: none; }
+.arm-lift { position: absolute; right: 8px; top: 52px; /* over the sky, not over a block */ display: flex; flex-direction: column; gap: 6px; }
+.arm-panel { width: 226px; flex: none; padding: 4px 8px 8px; overflow-y: auto; }
+.arm-panel fieldset { border: 1px solid #d0d0bf; border-radius: 4px; margin: 4px 0 10px; padding: 6px 9px 9px; background: #f5f4ea; } .arm-panel legend { color: #0046d5; padding: 0 3px; }
+.arm-row { display: grid; grid-template-columns: 54px 1fr 34px; gap: 6px; align-items: center; min-height: 28px; } .arm-row input { width: 100%; min-width: 0; margin: 0; } .arm-row output { text-align: right; font-variant-numeric: tabular-nums; }
+.arm-btns { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; } .arm-btns .xp-btn { flex: 1 1 90px; }
+.arm-bytes { font: bold 13px/1.5 "Lucida Console", Menlo, monospace; background: #0c1a12; color: #7dff8a; padding: 6px 8px; white-space: nowrap; overflow: hidden; } .arm-ack { font: 11px/1.4 "Lucida Console", Menlo, monospace; color: #4a4a40; margin-top: 5px; }
+@container arm (max-width: 560px) { .arm-main { flex-direction: column; } .arm-view { margin: 4px 4px 0; min-height: 210px; } .arm-panel { width: auto; max-height: 46%; } .arm-row { min-height: 34px; } }

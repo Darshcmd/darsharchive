@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRAILLEARN: Braille Tutor - Darsh Soni</title>
+<meta name="description" content="Six pins in a cardboard box that teach Braille by touch.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/braillearn">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BRAILLEARN: Braille Tutor - Darsh Soni">
+<meta property="og:description" content="Six pins in a cardboard box that teach Braille by touch.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/braillearn">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/braillearn.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b36a07">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#b36a07">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/glacier">Back: Forecasting Glacier Speed</a><a href="/projects/glovecare">Next: GloveCare</a></nav></header>
+<main>
+<div class="head">
+<h1>BRAILLEARN: Braille Tutor</h1>
+<p class="line">Six pins in a cardboard box that teach Braille by touch.</p>
+<p class="go"><button type="button" class="btn play" data-open="braille">Try a lesson here</button><a class="btn" href="https://braille-steel.vercel.app" target="_blank" rel="noopener">Try the web app</a><a class="btn" href="https://youtu.be/glY3Zs2khNY" target="_blank" rel="noopener">Watch on YouTube</a><a class="btn" href="https://github.com/Darshcmd/Braille" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div>
+<div class="top">
+<figure class="film"><a class="yt" href="https://www.youtube.com/watch?v=glY3Zs2khNY" data-yt="glY3Zs2khNY" target="_blank" rel="noopener" aria-label="Play the BRAILLEARN: Braille Tutor video"><img src="/data/photos/braille.jpg" alt="" decoding="async"><span aria-hidden="true">Play the video</span></a><figcaption>The box, the buttons and the browser.</figcaption></figure>
+<div class="story">
+<p>Six small servos push six pins up through the lid to form a Braille letter. The learner feels it and answers on six buttons laid out like the cell. A browser app talks to the board over USB, says each instruction aloud and tells you exactly which dot was wrong.</p>
+<p>It picks the next symbol by weight, so the ones you haven't solved, and those below 70% accuracy, come up more often. The web app works without the hardware too.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Pins</th><td>6 SG90 servos</td></tr><tr><th scope="row">Input</th><td>6 buttons</td></tr><tr><th scope="row">Teaches</th><td>26 letters, 10 digits, 15 contractions</td></tr><tr><th scope="row">Sound</th><td>148 recorded clips</td></tr><tr><th scope="row">Dashboard</th><td>Svelte + TypeScript</td></tr><tr><th scope="row">Board</th><td>Arduino Uno</td></tr><tr><th scope="row">Link</th><td>Web Serial, desktop Chrome or Edge</td></tr><tr><th scope="row">Made for</th><td>YUKTI Innovation</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>The app picks a letter</li><li>Pins rise one servo at a time</li><li>You press the matching buttons</li><li>It checks each dot and picks the next letter</li></ol>
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="wide"><a href="/data/photos/braille.jpg" data-zoom><img src="/data/photos/braille.jpg" alt="The working prototype" width="1079" height="719" loading="lazy" decoding="async"></a><figcaption>The working prototype</figcaption></figure><figure class="wide"><a href="/data/photos/web-braille.jpg" data-zoom><img src="/data/photos/web-braille.jpg" alt="The Braille tutor web app" width="1280" height="800" loading="lazy" decoding="async"></a><figcaption>The app it talks to</figcaption></figure><figure class="wide"><a href="/data/photos/br-cut.jpg" data-zoom><img src="/data/photos/br-cut.jpg" alt="Inside the box" width="1500" height="938" loading="lazy" decoding="async"></a><figcaption>Inside the box</figcaption></figure><figure class="wide"><a href="/data/photos/br-alpha.jpg" data-zoom><img src="/data/photos/br-alpha.jpg" alt="The alphabet it teaches" width="1500" height="844" loading="lazy" decoding="async"></a><figcaption>The alphabet it teaches</figcaption></figure><figure class="wide"><a href="/data/photos/br-weight.jpg" data-zoom><img src="/data/photos/br-weight.jpg" alt="How a solved letter becomes rarer" width="1500" height="844" loading="lazy" decoding="async"></a><figcaption>How a solved letter becomes rarer</figcaption></figure><figure class="wide"><a href="/data/photos/br-timing.jpg" data-zoom><img src="/data/photos/br-timing.jpg" alt="The pins move one after another" width="1500" height="844" loading="lazy" decoding="async"></a><figcaption>The pins move one after another</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

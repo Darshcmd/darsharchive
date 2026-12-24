@@ -1,0 +1,16 @@
+@import url("./games.kit.css");
+.app-blocks { display: flex; flex-direction: column; height: 100%; background: #ece9d8; outline: 0; }
+.bk-main { position: relative; container: bk / size; flex: 1; min-height: 0; display: flex; gap: 12px; padding: 10px; background: #1b2740 radial-gradient(circle at 30% 20%, #33486f, transparent 60%); } .bk-well { position: relative; flex: 1; min-width: 0; display: flex; justify-content: center; align-items: center; } .bk-cv { display: block; box-shadow: 0 0 0 3px #0a1020, 0 0 0 4px #5f7bb0; outline: 0; touch-action: none; }
+.bk-side { width: 96px; flex: none; color: #fff; } .bk-lab, .bk-stat span { color: #9fc0ff; display: block; } .bk-mini { display: block; margin: 4px 0 12px; background: rgba(6, 12, 28, .55); border: 1px solid #3f5788; } .bk-stat { margin-bottom: 9px; } .bk-stat b { font: 800 21px/1.15 "Trebuchet MS", Tahoma, sans-serif; font-variant-numeric: tabular-nums; }
+.bk-pads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 0 8px 8px; } .bk-pads .xp-btn { min-height: 44px; touch-action: none; user-select: none; -webkit-user-select: none; }
+/* a small board is narrower than the card: the card uses the whole width. A short window: the numbers beside their names */
+@container bk (max-width: 340px) { .bk-well { position: static; } }
+@container bk (max-height: 410px) { .bk-mini { margin: 2px 0 5px; } .bk-stat { display: flex; justify-content: space-between; align-items: baseline; margin: 0; } .bk-stat b { font-size: 15px; } }
+/* a phone held sideways: the buttons move beside the board */
+@media (max-height: 500px) and (min-width: 560px) {
+  .dx-mobile .app-blocks { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 46%); }
+  .dx-mobile .app-blocks > .kx-menubar { grid-column: 1 / -1; } .dx-mobile .app-blocks > .kx-statusbar { grid-column: 1 / -1; }
+  .dx-mobile .bk-main { padding: 6px 8px; container-type: normal; } .dx-mobile .bk-well { position: static; } .dx-mobile .bk-side { width: 186px; display: grid; grid-template: auto auto repeat(3, auto) / 86px 1fr; column-gap: 14px; align-content: start; }
+  .dx-mobile .bk-side > :nth-child(1), .dx-mobile .bk-side > :nth-child(2) { grid-column: 1; } .dx-mobile .bk-side > :nth-child(2) { grid-row: 2 / 6; } .dx-mobile .bk-side > :nth-child(n+3) { grid-column: 2; margin-bottom: 4px; } .dx-mobile .bk-side > :nth-child(3) { grid-row: 1; }
+  .dx-mobile .bk-pads { grid-template-rows: 1fr 1fr; padding: 6px 8px 8px 0; } .dx-mobile .bk-pads .xp-btn { height: auto; }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Ways to Drive an Arm - Darsh Soni</title>
+<meta name="description" content="One arm, three controllers: coloured markers, a bare hand, a red card.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/arm-suite">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Three Ways to Drive an Arm - Darsh Soni">
+<meta property="og:description" content="One arm, three controllers: coloured markers, a bare hand, a red card.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/arm-suite">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/arm-suite.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#364fc7">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#364fc7">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/cobots">Back: PiperX, LIMO &amp; TurtleBot</a><a href="/projects/prosthetic-eyes">Next: Prosthetic Eyes / EGO</a></nav></header>
+<main>
+<div class="head">
+<h1>Three Ways to Drive an Arm</h1>
+<p class="line">One arm, three controllers: coloured markers, a bare hand, a red card.</p>
+<p class="go"><button type="button" class="btn play" data-open="arm">Drive the arm</button><a class="btn" href="https://github.com/Darshcmd/Multiple_Robotic_Arm_Projects" target="_blank" rel="noopener">Source on GitHub</a><a class="btn" href="https://github.com/Darshcmd/camo-based-mobile-robotic-arm-pick-and-place" target="_blank" rel="noopener">6-DOF arm with Camo</a></p>
+</div>
+<div class="top">
+<figure class="hero"><a href="/data/photos/arm2.jpg" data-zoom><img src="/data/photos/arm2.jpg" alt="The white 3D-printed robotic arm beside a laptop" width="844" height="1500" decoding="async"></a><figcaption>Same arm, new boss</figcaption></figure>
+<div class="story">
+<p>The same 5-DOF arm and the same serial protocol, with only the sensing swapped. The first version tracks coloured blocks, the second tracks a bare hand with MediaPipe, and the third follows a red card with a dark dot.</p>
+<p>A sister project takes the bare-hand idea to a six-joint arm watched by an overhead phone camera: open your hand and the claw opens, make a fist and it grips, press space and everything holds still.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Controllers</th><td>markers, hand, red card</td></tr><tr><th scope="row">Shared</th><td>Uno, PCA9685, one protocol</td></tr><tr><th scope="row">6-DOF version</th><td>MediaPipe, 21 hand points, One Euro filter</td></tr></tbody></table>
+</div>
+</div>
+
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="wide"><a href="/data/photos/arm-ill3.jpg" data-zoom><img src="/data/photos/arm-ill3.jpg" alt="Two charts: a smoothed joint angle follows a sudden change in a few frames, and shakes less when the arm is still" width="1500" height="806" loading="lazy" decoding="async"></a><figcaption>Why the angles are smoothed</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

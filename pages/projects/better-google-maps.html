@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BetterGoogleMaps - Darsh Soni</title>
+<meta name="description" content="If everyone takes the fastest road, it stops being the fastest road.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/better-google-maps">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BetterGoogleMaps - Darsh Soni">
+<meta property="og:description" content="If everyone takes the fastest road, it stops being the fastest road.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/better-google-maps">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/better-google-maps.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#a61e4d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#a61e4d">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/robotic-arm">Back: Robotic Arm</a><a href="/projects/nl-to-er">Next: Plain English to ER Diagram</a></nav></header>
+<main>
+<div class="head">
+<h1>BetterGoogleMaps</h1>
+<p class="line">If everyone takes the fastest road, it stops being the fastest road.</p>
+<p class="go"><button type="button" class="btn play" data-open="bench" data-arg="roads">Share out the traffic</button><a class="btn" href="https://darshcmd.github.io/BetterGoogleMaps/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/Darshcmd/BetterGoogleMaps" target="_blank" rel="noopener">Source on GitHub</a><a class="btn" href="https://github.com/Darshcmd/BetterGoogleMapsConcept" target="_blank" rel="noopener">The concept</a></p>
+</div>
+<div class="top">
+<figure class="hero"><a href="/data/photos/maps-flow.jpg" data-zoom><img src="/data/photos/maps-flow.jpg" alt="Two maps from Guindy to Chennai Central: one thick red route on the left, three thinner blue ones on the right" width="1500" height="994" decoding="async"></a><figcaption>One route against three</figcaption></figure>
+<div class="story">
+<p>A map app answers one traveller at a time. This answers all of them at once: given 2,000 people going the same way, how should they split so the city loses the least time?</p>
+<p>It uses real OpenStreetMap roads, the standard congestion curve and a solver that spreads travellers over routes. From Guindy to Chennai Central, the average trip drops from 21.7 to 17.1 minutes. Demand is simulated and road capacities are estimated.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Time saved</th><td>0% to 45.1% on 21 Chennai trips, 18.1% on average</td></tr><tr><th scope="row">Travellers</th><td>2,000, simulated</td></tr><tr><th scope="row">Built with</th><td>FastAPI, OSMnx, NetworkX, Leaflet</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Download the real road network</li><li>Find several routes, not one</li><li>Move people until nobody gains</li><li>Draw the split on a map</li></ol>
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="wide"><a href="/data/photos/web-maps.jpg" data-zoom><img src="/data/photos/web-maps.jpg" alt="The BetterGoogleMaps demo page" width="1280" height="800" loading="lazy" decoding="async"></a><figcaption>The live demo</figcaption></figure><figure class="wide"><a href="/data/photos/maps-pre.jpg" data-zoom><img src="/data/photos/maps-pre.jpg" alt="Chart of the average time per traveller on 21 Chennai trips, everyone on one route against the shared split" width="1500" height="1022" loading="lazy" decoding="async"></a><figcaption>Every saved route</figcaption></figure><figure class="wide"><a href="/data/photos/maps-bpr.jpg" data-zoom><img src="/data/photos/maps-bpr.jpg" alt="Line chart: travel time and marginal cost rise steeply once a road is over capacity" width="1500" height="844" loading="lazy" decoding="async"></a><figcaption>Why a full road gets slow so fast</figcaption></figure><figure class="wide"><a href="/data/photos/maps-sim.jpg" data-zoom><img src="/data/photos/maps-sim.jpg" alt="Two charts: the solver moves from everyone on one route to a mixed split, and the costs of the three routes meet" width="1500" height="881" loading="lazy" decoding="async"></a><figcaption>The solver walking to the best split</figcaption></figure><figure class=""><a href="/data/photos/graph.jpg" data-zoom><img src="/data/photos/graph.jpg" alt="A graph of seven numbered nodes joined by arrows" width="640" height="480" loading="lazy" decoding="async"></a><figcaption>Where it began: a seven-node graph</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

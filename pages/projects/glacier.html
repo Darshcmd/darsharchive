@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forecasting Glacier Speed - Darsh Soni</title>
+<meta name="description" content="Where will the ice be moving twelve days from now?">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/glacier">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Forecasting Glacier Speed - Darsh Soni">
+<meta property="og:description" content="Where will the ice be moving twelve days from now?">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/glacier">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/glacier.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1971c2">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#1971c2">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/pingbot">Back: PingBot</a><a href="/projects/braillearn">Next: BRAILLEARN: Braille Tutor</a></nav></header>
+<main>
+<div class="head">
+<h1>Forecasting Glacier Speed</h1>
+<p class="line">Where will the ice be moving twelve days from now?</p>
+<p class="go"><button type="button" class="btn play" data-open="bench" data-arg="ice">Track the ice yourself</button><a class="btn" href="https://www.kaggle.com/datasets/darshsoni/daugaard-jensen-glacier-velocity" target="_blank" rel="noopener">Dataset and notebooks on Kaggle</a></p>
+</div>
+<div class="top">
+<figure class="hero"><a href="/data/photos/glacier.jpg" data-zoom><img src="/data/photos/glacier.jpg" alt="The poster. The map is a speed map the model predicted" width="1024" height="1280" decoding="async"></a><figcaption>The poster. The map is a speed map the model predicted</figcaption></figure>
+<div class="story">
+<p>Four months of research, May to August 2026, as an AI research intern at the Centre for Cyber Physical Systems, VIT Chennai. The glacier is Daugaard-Jensen, in East Greenland, and the job was to forecast its speed.</p>
+<p>There was no ready-made dataset, so the first job was to build one. I took pairs of Sentinel-1 radar images from eight years, measured how far the ice had shifted between them with offset tracking in ESA SNAP, and ended up with 35 speed maps. They are public on Kaggle, with the eight notebooks that go from raw data to final comparison.</p>
+<p>Then the forecasting: a temporal CNN, SimVP, ConvLSTM and finally my own model, the Persistence-Gated Residual Swin.</p>
+<p>My model learns only what plain persistence gets wrong. Persistence turned out to be a hard baseline to beat. The paper is submitted to Results in Engineering, an Elsevier journal, and is under review.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Internship</th><td>CCPS, VIT Chennai, May to August 2026</td></tr><tr><th scope="row">Glacier</th><td>Daugaard-Jensen, East Greenland</td></tr><tr><th scope="row">Data</th><td>8 years of Sentinel-1 SAR, ESA SNAP offset tracking</td></tr><tr><th scope="row">Dataset</th><td>35 speed maps, 22 GB, public on Kaggle</td></tr><tr><th scope="row">Notebooks</th><td>8, from raw data to final comparison</td></tr><tr><th scope="row">R²</th><td>0.856</td></tr><tr><th scope="row">RMSE</th><td>0.568 m/day</td></tr><tr><th scope="row">Against</th><td>7 baselines, MAE cut 46-49% vs Linear Trend, CNN and SimVP</td></tr><tr><th scope="row">Checked with</th><td>grouped 5-fold CV, Wilcoxon, ablations</td></tr><tr><th scope="row">Paper</th><td>submitted to Results in Engineering, under review</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Pair radar images 12 days apart</li><li>Track how far the ice moved</li><li>Clean it into 35 speed maps</li><li>Train, then compare with 7 baselines</li></ol>
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="wide"><a href="/data/photos/ice-model.jpg" data-zoom><img src="/data/photos/ice-model.jpg" alt="The model, redrawn from my manuscript" width="1500" height="768" loading="lazy" decoding="async"></a><figcaption>The model, redrawn from my manuscript</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

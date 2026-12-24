@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robotic Arm - Darsh Soni</title>
+<meta name="description" content="A desktop arm that copies mine, using a webcam and three LEGO markers.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/robotic-arm">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Robotic Arm - Darsh Soni">
+<meta property="og:description" content="A desktop arm that copies mine, using a webcam and three LEGO markers.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/robotic-arm">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/robotic-arm.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f5fae">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#1f5fae">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/railway-rover">Back: Railway Crack &amp; Obstacle Rover</a><a href="/projects/better-google-maps">Next: BetterGoogleMaps</a></nav></header>
+<main>
+<div class="head">
+<h1>Robotic Arm</h1>
+<p class="line">A desktop arm that copies mine, using a webcam and three LEGO markers.</p>
+<p class="go"><button type="button" class="btn play" data-open="arm">Drive the arm</button><a class="btn" href="https://github.com/Darshcmd/RoboticArm" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div>
+<div class="top tall">
+<figure class="film tall"><video src="/media/robotic-arm.mp4" poster="/data/photos/arm1.jpg" controls playsinline preload="none" aria-label="Video: Robotic Arm"></video><figcaption>My arm on the left, its arm on the right.</figcaption></figure>
+<div class="story">
+<p>Five servos, 3D-printed links and an Arduino Uno. I wear a coloured marker on my wrist, elbow and tricep. OpenCV finds the three colours with HSV segmentation and contours, Python calculates the joint angles from them, and the arm follows in real time.</p>
+<p>It started as a fork of Jingzhou Liu's open project. I replaced the direct PWM pins with a PCA9685 servo driver, gave it a claw and a rotating base, blanked my face out of the colour masks, and wrote a framed serial protocol: a frame with an impossible angle is dropped.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Joints</th><td>5: three standard servos, two micro</td></tr><tr><th scope="row">Controller</th><td>Arduino Uno + PCA9685 I2C servo driver</td></tr><tr><th scope="row">Vision</th><td>OpenCV: HSV masks, contours, joint kinematics</td></tr><tr><th scope="row">Accuracy</th><td>85% tracking</td></tr><tr><th scope="row">Protocol</th><td>binary serial, filtered to stop motor chatter</td></tr><tr><th scope="row">Base</th><td>turns 45 degrees per press</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Webcam frame, face masked out</li><li>HSV masks find green, red and yellow</li><li>Angles smoothed, checked, sent as 6 bytes</li><li>Uno checks the frame and moves the servos</li></ol>
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="high"><a href="/data/photos/arm1.jpg" data-zoom><img src="/data/photos/arm1.jpg" alt="The arm on my desk" width="844" height="1500" loading="lazy" decoding="async"></a><figcaption>The arm on my desk</figcaption></figure><figure class="high"><a href="/data/photos/arm2.jpg" data-zoom><img src="/data/photos/arm2.jpg" alt="The white 3D-printed robotic arm beside a laptop" width="844" height="1500" loading="lazy" decoding="async"></a><figcaption>From the side</figcaption></figure><figure class="wide"><a href="/data/photos/arm-claw.jpg" data-zoom><img src="/data/photos/arm-claw.jpg" alt="The claw I added" width="1500" height="844" loading="lazy" decoding="async"></a><figcaption>The claw I added</figcaption></figure><figure class="high"><a href="/data/photos/arm-driver.jpg" data-zoom><img src="/data/photos/arm-driver.jpg" alt="PCA9685 servo driver" width="844" height="1500" loading="lazy" decoding="async"></a><figcaption>PCA9685 servo driver</figcaption></figure><figure class="high"><a href="/data/photos/arm-uno.jpg" data-zoom><img src="/data/photos/arm-uno.jpg" alt="The Uno that checks every frame" width="844" height="1500" loading="lazy" decoding="async"></a><figcaption>The Uno that checks every frame</figcaption></figure><figure class="high"><a href="/data/photos/arm-link.jpg" data-zoom><img src="/data/photos/arm-link.jpg" alt="Printed links" width="844" height="1500" loading="lazy" decoding="async"></a><figcaption>Printed links</figcaption></figure><figure class="high"><a href="/data/photos/arm-servo.jpg" data-zoom><img src="/data/photos/arm-servo.jpg" alt="Base servo" width="844" height="1500" loading="lazy" decoding="async"></a><figcaption>Base servo</figcaption></figure><figure class="wide"><a href="/data/photos/arm-ill1.jpg" data-zoom><img src="/data/photos/arm-ill1.jpg" alt="Drawing: the angles of a human arm mapped to the joints of the robotic arm" width="1500" height="1022" loading="lazy" decoding="async"></a><figcaption>Pose to joints</figcaption></figure><figure class="wide"><a href="/data/photos/arm-ill2.jpg" data-zoom><img src="/data/photos/arm-ill2.jpg" alt="Diagram of the six-byte serial frame and the check the Uno makes on it" width="1500" height="909" loading="lazy" decoding="async"></a><figcaption>Six bytes per move</figcaption></figure><figure class="wide"><a href="/data/photos/arm-ill4.jpg" data-zoom><img src="/data/photos/arm-ill4.jpg" alt="Diagram: the green, red and yellow masks, each with the face area removed" width="1500" height="855" loading="lazy" decoding="async"></a><figcaption>What the camera keeps and drops</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prosthetic Eyes / EGO - Darsh Soni</title>
+<meta name="description" content="Two camera eyeballs that remember what they can no longer see.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/prosthetic-eyes">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Prosthetic Eyes / EGO - Darsh Soni">
+<meta property="og:description" content="Two camera eyeballs that remember what they can no longer see.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/prosthetic-eyes">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/prosthetic-eyes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6e76">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#0b6e76">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/cobots">Back: PiperX, LIMO &amp; TurtleBot</a><a href="/projects/darsh-archive">Next: Darsh Archive</a></nav></header>
+<main>
+<div class="head">
+<h1>Prosthetic Eyes / EGO</h1>
+<p class="line">Two camera eyeballs that remember what they can no longer see.</p>
+<p class="go"><button type="button" class="btn play" data-open="bench" data-arg="eyes">Play the cup game</button><a class="btn" href="https://github.com/Darshcmd/prosthetic-eyes" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div>
+<div class="top">
+<figure class="hero"><a href="/data/photos/eyes-n.jpg" data-zoom><img src="/data/photos/eyes-n.jpg" alt="Four CAD views of the two eyes on their mount, looking ahead" width="1280" height="360" decoding="async"></a><figcaption>CAD: looking ahead</figcaption></figure>
+<div class="story">
+<p>Each eye has a camera in its pupil and its own two-axis gimbal, and both run on a Jetson AGX Orin with ROS 2. The question behind it: if an eye can't see a whole scene, how much does a small world model help it remember hidden objects, and choose where to look?</p>
+<p>So far, in simulation, the memory gain reproduces and the gaze gain does not. The CAD and the software are finished and tested. The eyes themselves are not built yet.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Status</th><td>CAD and software done, hardware next</td></tr><tr><th scope="row">Computer</th><td>Jetson AGX Orin, ROS 2</td></tr><tr><th scope="row">Tests</th><td>83 passing, plus 13 CAD tests</td></tr><tr><th scope="row">Parts</th><td>about Rs 17,000 without printing</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>A 120 degree lens, cropped to a narrow fovea</li><li>Cups and balls tracked on the table</li><li>A belief over every place a ball could be</li><li>The next look goes where it learns most</li></ol>
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="wide"><a href="/data/photos/eyes-d.jpg" data-zoom><img src="/data/photos/eyes-d.jpg" alt="Four CAD views of the two eyes, each turned its own way" width="1280" height="360" loading="lazy" decoding="async"></a><figcaption>CAD: each eye moves on its own</figcaption></figure><figure class="wide"><a href="/data/photos/eyes-l.jpg" data-zoom><img src="/data/photos/eyes-l.jpg" alt="Four CAD views of the two eyes looking up and to the left" width="1280" height="360" loading="lazy" decoding="async"></a><figcaption>CAD: up and left</figcaption></figure><figure class="wide"><a href="/data/photos/eyes-2.jpg" data-zoom><img src="/data/photos/eyes-2.jpg" alt="Cartoon: a 120 degree lens sees every cup, and a narrow view is cut out around one" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Cutting a narrow view</figcaption></figure><figure class="wide"><a href="/data/photos/eyes-3.jpg" data-zoom><img src="/data/photos/eyes-3.jpg" alt="Cartoon: three cups are in view, and the ways two balls can hide are kept in mind while cups swap out of sight" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>What it remembers</figcaption></figure><figure class="wide"><a href="/data/photos/eyes-4.jpg" data-zoom><img src="/data/photos/eyes-4.jpg" alt="Cartoon: a seesaw weighs bits learned against the seconds it takes to turn" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Is that cup worth the trip?</figcaption></figure><figure class="wide"><a href="/data/photos/eyes-5.jpg" data-zoom><img src="/data/photos/eyes-5.jpg" alt="Cartoon: one person is still followed behind a wall, past a look-alike" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Following one person</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

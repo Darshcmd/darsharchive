@@ -1,0 +1,53 @@
+{
+ "name": "Soldering Tapes",
+ "tracks": [
+  {
+   "id": "servo-at-2am",
+   "title": "Servo at 2 a.m.",
+   "artists": "Darsh XP",
+   "note": "For the hour when the wiring finally makes sense.",
+   "ms": 91921,
+   "src": "/media/music/servo-at-2am.mp3"
+  },
+  {
+   "id": "marina-558",
+   "title": "Marina, 5:58 p.m.",
+   "artists": "Darsh XP",
+   "note": "The sky from the window of the room.",
+   "ms": 92643,
+   "src": "/media/music/marina-558.mp3"
+  },
+  {
+   "id": "forty-commits",
+   "title": "Forty Commits Later",
+   "artists": "Darsh XP",
+   "note": "It works. Nobody knows why.",
+   "ms": 94929,
+   "src": "/media/music/forty-commits.mp3"
+  },
+  {
+   "id": "slow-ice",
+   "title": "Slow Ice",
+   "artists": "Darsh XP",
+   "note": "0.568 metres a day, give or take.",
+   "ms": 88661,
+   "src": "/media/music/slow-ice.mp3"
+  },
+  {
+   "id": "cats-behind-the-door",
+   "title": "Cats Behind the Door",
+   "artists": "Darsh XP",
+   "note": "Theme from PingBot. They heard the fridge.",
+   "ms": 88833,
+   "src": "/media/music/cats-behind-the-door.mp3"
+  },
+  {
+   "id": "last-train-home",
+   "title": "Last Train Home",
+   "artists": "Darsh XP",
+   "note": "Track clear all the way to Jaipur.",
+   "ms": 93500,
+   "src": "/media/music/last-train-home.mp3"
+  }
+ ]
+}

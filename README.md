@@ -96,4 +96,4 @@ git push
 
 Pushing to `main` makes Vercel build the site and publish it at https://darsh-archive.vercel.app. Your local `build` folder is never uploaded. The picture shows the earlier setup, where GitHub Actions did this.
 
-GitHub Pages now only serves the two files in `pages/`, which forward https://darsh.is-a.dev to the new portfolio.
+GitHub Pages serves `pages/`, a built copy of the new portfolio, at https://darsh.is-a.dev.

@@ -1,0 +1,8 @@
+/* The card over the picture in Track Run, Flutter and Blocks */
+.gk-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(300px, calc(100% - 28px)); max-height: calc(100% - 20px); overflow: auto; box-sizing: border-box; margin: 0; padding: 18px 18px 16px; text-align: center; background: #fffdf4; color: #1d2433; border: 3px solid #1d2433; box-shadow: 6px 6px 0 rgba(20, 16, 40, .45); animation: gk-in .22s cubic-bezier(.2, 1.4, .5, 1); }
+.gk-card[hidden] { display: none; } .gk-card h2 { margin: 0 0 8px; font: 800 26px/1.1 "Trebuchet MS", Tahoma, sans-serif; letter-spacing: -.01em; color: #1d2433; } .gk-card p { margin: 0 0 4px; font-size: 13px; line-height: 1.45; }
+.gk-card dl { margin: 10px 0 0; text-align: left; } .gk-card dl div { display: flex; justify-content: space-between; padding: 4px 2px; border-bottom: 1px solid #ddd6bf; font-size: 13px; } .gk-card dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.gk-btns { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; } .gk-btns .xp-btn { min-height: 32px; font-size: 13px; } .dx-mobile .gk-btns .xp-btn { min-height: 44px; }
+@keyframes gk-in { from { transform: translate(-50%, -42%) scale(.94); opacity: 0; } } @keyframes gk-pop { 40% { transform: scale(1.35); } }
+@media (prefers-reduced-motion: reduce) { .gk-card { animation: none; } }
+@media (max-height: 500px) { .gk-card { width: min(360px, calc(100% - 28px)); padding: 10px 14px 12px; } .gk-card h2 { margin-bottom: 4px; font-size: 21px; } .gk-card dl { margin-top: 2px; } .gk-card dl div { padding: 2px; } .gk-btns { flex-direction: row; margin-top: 8px; } .gk-btns .xp-btn { flex: 1; } }

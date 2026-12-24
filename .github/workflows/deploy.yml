@@ -29,7 +29,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './pages'      # darsh.is-a.dev only forwards; the archive itself is built by Vercel
+          path: './pages'      # the new portfolio, built copy; the archive itself is built by Vercel
 
       - name: Deploy to GitHub Pages
         id: deployment

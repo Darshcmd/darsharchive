@@ -1,0 +1,10 @@
+/* Notepad (apps-owned). Scoped under .app-notepad */
+.app-notepad .np-wrap { flex: 1; min-height: 0; display: flex; background: #fff; border-top: 1px solid #a5a196; box-shadow: inset 1px 1px 0 #716f64; padding: 1px 0 0 1px; }
+.app-notepad .np-text {
+  flex: 1; width: 100%; min-height: 0; margin: 0; border: 0; outline: none; resize: none; padding: 2px 4px;
+  font: 13px/1.38 "Lucida Console", "Courier New", Menlo, monospace; color: #000; background: #fff;
+  white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 8;
+}
+.app-notepad.np-nowrap .np-text { white-space: pre; overflow-wrap: normal; overflow-x: auto; }
+.app-notepad .np-text::selection { background: #316ac5; color: #fff; }
+.dx-mobile .app-notepad .np-text { font-size: 16px; }

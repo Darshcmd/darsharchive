@@ -1,0 +1,43 @@
+/* One page per project, shown inside Darsh Explorer (and fine on its own). A 2003 homepage, tidied up. */
+:root { --ink: #16233a; --soft: #4a5a75; --line: #cdd8ea; --tint: color-mix(in srgb, var(--c) 8%, #fff); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.6 Tahoma, Verdana, "DejaVu Sans", sans-serif; }
+a { color: #0b4fb3; }
+.bar { display: flex; gap: 16px; align-items: center; justify-content: space-between; padding: 7px 20px; background: linear-gradient(#f7faff, #dfe9f8); border-bottom: 1px solid #a9bfe0; font-size: 12px; }
+.bar nav { display: flex; gap: 18px; min-width: 0; } .bar nav a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.home { font-weight: bold; text-decoration: none; flex: none; }
+main { max-width: 1040px; margin: 0 auto; padding: 0 20px 48px; }
+.head { padding: 30px 0 22px; border-bottom: 6px solid var(--c); margin-bottom: 26px; }
+h1 { font: bold clamp(30px, 6vw, 54px)/1.05 "Trebuchet MS", Tahoma, sans-serif; letter-spacing: -.02em; margin: 0; color: var(--c); text-wrap: balance; }
+.line { font-size: clamp(17px, 2.4vw, 21px); line-height: 1.4; margin: 12px 0 0; max-width: 34em; text-wrap: pretty; }
+.go { display: flex; flex-wrap: wrap; gap: 9px; margin: 18px 0 0; }
+.btn { font: inherit; font-size: 13px; color: #10223f; text-decoration: none; padding: 7px 14px; border: 1px solid #003c74; border-radius: 3px; background: linear-gradient(#fff, #ece9d8 88%, #d6d0bf); cursor: pointer; }
+.btn:hover { box-shadow: inset 0 0 0 2px #f8b636; } .btn:active { background: #e2ddcd; }
+.btn.play { background: linear-gradient(color-mix(in srgb, var(--c) 78%, #fff), var(--c)); color: #fff; border-color: color-mix(in srgb, var(--c) 60%, #000); font-weight: bold; }
+:focus-visible { outline: 2px solid #f8b636; outline-offset: 2px; }
+.top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 30px; align-items: start; }
+.top.tall { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); }
+.story p { margin: 0 0 1em; max-width: 60ch; }
+figure { margin: 0; } img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 12.5px; line-height: 1.4; color: var(--soft); padding: 7px 0 0; }
+.hero img, .film iframe, .film video, .shots img { border: 1px solid var(--line); background: #f4f7fc; }
+.hero img { max-height: 560px; object-fit: contain; }
+.yt { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); background: #0b1220; }
+.yt img { width: 100%; height: 100%; object-fit: cover; } .yt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgba(5, 10, 25, .62)); }
+.yt span { position: absolute; z-index: 1; left: 14px; bottom: 14px; padding: 9px 16px 9px 38px; border-radius: 3px; background: var(--c); color: #fff; font-weight: bold; font-size: 14px; box-shadow: 0 2px 8px rgba(0, 0, 0, .35); }
+.yt span::before { content: ""; position: absolute; left: 16px; top: 50%; margin-top: -7px; border: solid transparent; border-width: 7px 0 7px 12px; border-left-color: #fff; } .yt:hover span { filter: brightness(1.15); }
+.film iframe, .film video { display: block; width: 100%; aspect-ratio: 16 / 9; } .film.tall video { aspect-ratio: 480 / 864; background: #000; }
+table { width: 100%; border-collapse: collapse; background: var(--tint); font-size: 13.5px; } caption { text-align: left; font-weight: bold; padding: 6px 10px; background: var(--c); color: #fff; }
+th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-top: 1px solid color-mix(in srgb, var(--c) 22%, #fff); } th { width: 32%; font-weight: bold; }
+h2 { font: bold 22px/1.2 "Trebuchet MS", Tahoma, sans-serif; margin: 40px 0 14px; }
+.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0; border: 1px solid var(--line); }
+.steps li { counter-increment: s; padding: 14px 16px 16px; border-right: 1px solid var(--line); line-height: 1.4; } .steps li::before { content: counter(s); display: block; font: bold 30px/1.1 "Trebuchet MS", sans-serif; color: var(--c); margin-bottom: 4px; } .steps li:last-child { border-right: 0; border-bottom: 0; }
+.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; grid-auto-flow: dense; align-items: start; } .shots .wide { grid-column: span 2; } [data-zoom] { display: block; cursor: zoom-in; } [data-zoom]:hover img { border-color: var(--c); }
+.people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 24px; line-height: 1.45; } .people li { border-top: 3px solid var(--c); padding-top: 9px; } .people b { display: block; }
+dialog { border: 0; padding: 0; background: none; max-width: 96vw; max-height: 96vh; } dialog::backdrop { background: rgb(8 16 32 / .86); } dialog img { width: auto; max-width: 96vw; max-height: 88vh; background: #fff; } dialog p { color: #fff; margin: 8px 2px 0; font-size: 14px; } dialog .btn { position: absolute; right: 8px; top: 8px; }
+@media (max-width: 760px) { .top, .top.tall { grid-template-columns: minmax(0, 1fr); } .film.tall { max-width: 300px; } .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bar nav a:first-child { display: none; } .bar { padding: 0 14px; } .bar a { display: inline-block; min-width: 40px; line-height: 40px; } .btn { min-height: 40px; display: inline-flex; align-items: center; font-size: 14px; } figcaption a, .people a { display: inline-block; padding: 12px 0; } main { padding: 0 14px 40px; } .steps li { border-right: 0; border-bottom: 1px solid var(--line); } }
+/* a phone on its side or a tablet: wide, but still a finger */
+@media (pointer: coarse) and (min-width: 761px) { .bar a { display: inline-block; min-width: 40px; line-height: 40px; } .btn { min-height: 40px; display: inline-flex; align-items: center; font-size: 14px; } figcaption a, .people a { display: inline-block; padding: 12px 0; } }
+/* light project colours (gold, orange): darker where they carry words, so the words stay readable */
+@supports (color: oklch(from red l c h)) { h1, .steps li::before { color: oklch(from var(--c) min(l, .56) c h); } caption { background: oklch(from var(--c) min(l, .54) c h); } .btn.play, .yt span { background: oklch(from var(--c) min(l, .54) c h); } }

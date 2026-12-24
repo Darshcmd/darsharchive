@@ -2,17 +2,241 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<script>if (/[?&](open|desktop|shot)\b/.test(location.search)) location.replace('/desk' + location.search + location.hash);</script>
+<link rel="preconnect" href="https://darsh-xp.vercel.app" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Darsh Soni</title>
-<meta name="description" content="Darsh Soni builds robots, AI and tools for people.">
-<link rel="canonical" href="https://darsh-xp.vercel.app/room">
-<meta property="og:title" content="Darsh Soni">
-<meta property="og:description" content="Darsh Soni builds robots, AI and tools for people.">
-<meta property="og:image" content="https://darsh-xp.vercel.app/room/og.jpg">
+<title>Darsh XP: Darsh Soni's room</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23f7f3e6'/%3E%3Crect x='1' y='1' width='6' height='6' fill='%233f86e6'/%3E%3Crect x='9' y='1' width='6' height='6' fill='%2386b8ef'/%3E%3Crect x='12' y='3' width='2' height='2' fill='%23ffd23a'/%3E%3Crect x='1' y='9' width='6' height='6' fill='%234a9f22'/%3E%3Crect x='9' y='9' width='6' height='6' fill='%232f7d22'/%3E%3C/svg%3E">
+<meta name="description" content="Darsh Soni builds robots, AI and web tools. Step into the room, pick things up, and power on the portfolio.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Darsh Soni · AI, Robotics &amp; things that move">
+<meta property="og:description" content="Step into the room and power on the portfolio: a robotic arm, a Braille box, a rover and a way to say hello.">
+<meta property="og:image" content="https://darsh.is-a.dev/room/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://darsh.is-a.dev/">
 <meta name="twitter:card" content="summary_large_image">
-<script>location.replace('https://darsh-xp.vercel.app/' + location.search + location.hash);</script>
-<meta http-equiv="refresh" content="0; url=https://darsh-xp.vercel.app/">
-<style>html{background:#14100d;color:#eadfce;font:16px system-ui}body{margin:20vh auto;text-align:center}a{color:inherit}</style>
+<meta name="twitter:title" content="Darsh Soni · Portfolio">
+<meta name="twitter:description" content="Robots, AI and web tools. Step into the room and power on the portfolio.">
+<meta name="twitter:image" content="https://darsh.is-a.dev/room/og.jpg">
+<link rel="canonical" href="https://darsh.is-a.dev/">
+<!-- opt: written by dev/optimise-room.mjs -->
+<link rel="preload" href="/room/opt/aPhone.16283750ab.avif" as="image" type="image/avif" media="(pointer: coarse) and (max-width: 620px), (pointer: coarse) and (max-width: 900px) and (max-height: 620px)" fetchpriority="high">
+<link rel="preload" href="/room/opt/a.1ff576a425.avif" as="image" type="image/avif" media="not all and (pointer: coarse), (pointer: coarse) and (min-width: 620.02px) and (min-height: 620.02px), (min-width: 900.02px)" fetchpriority="high">
+<link rel="preload" href="/room/opt/meta.d18ec62b1e.json" as="fetch" crossorigin>
+<link rel="preload" href="/room/opt/glb.564414facf.glb" as="fetch" crossorigin>
+<script>window.__opt = {"meta":"/room/opt/meta.d18ec62b1e.json","glb":"/room/opt/glb.564414facf.glb","a":"/room/opt/a.1ff576a425.avif","aPhone":"/room/opt/aPhone.16283750ab.avif","b":"/room/opt/b.230ae282e0.avif","off":"/room/opt/off.34407ba12c.avif","bOff":"/room/opt/bOff.52d6855a78.avif","inAv1":"/room/opt/inAv1.967c369268.mp4","inHevc":"/room/opt/inHevc.f1fac2385a.mp4","outAv1":"/room/opt/outAv1.09919b2daa.mp4","outHevc":"/room/opt/outHevc.4b2bed6aa4.mp4","inOffAv1":"/room/opt/inOffAv1.dcf356ff6f.mp4","inOffHevc":"/room/opt/inOffHevc.0b5020f12b.mp4","outOffAv1":"/room/opt/outOffAv1.292aa3026d.mp4","outOffHevc":"/room/opt/outOffHevc.aa7715f84d.mp4","phone":"(pointer: coarse) and (max-width: 620px), (pointer: coarse) and (max-width: 900px) and (max-height: 620px)","sizes":{"room.json":12222,"room.glb":556260,"projA.jpg":645504,"projB.jpg":527555,"projA_off.jpg":209802,"projB_off.jpg":269762,"push-in.mp4":3421789,"push-out.mp4":3407119,"push-in-off.mp4":1705421,"push-out-off.mp4":1703958}};</script>
+<!-- /opt -->
+<script type="importmap">
+{ "imports": {
+  "three": "/vendor/three-0.187.0/build/three.module.min.js",
+  "three/addons/": "/vendor/three-0.187.0/examples/jsm/"
+} }
+</script>
+<link rel="modulepreload" href="/vendor/three-0.187.0/build/three.module.min.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/build/three.core.min.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/loaders/DRACOLoader.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/utils/SkeletonUtils.js">
+<link rel="modulepreload" href="/lib/post.js">
+<link rel="modulepreload" href="/lib/slim.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/postprocessing/Pass.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/postprocessing/UnrealBloomPass.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/shaders/CopyShader.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/shaders/LuminosityHighPassShader.js">
+<link rel="modulepreload" href="/room/room.js">
+<link rel="modulepreload" href="/room/radio.js">
+<link rel="preload" href="/vendor/three-0.187.0/examples/jsm/libs/draco/draco_wasm_wrapper.js" as="fetch" crossorigin>
+<link rel="preload" href="/vendor/three-0.187.0/examples/jsm/libs/draco/draco_decoder.wasm" as="fetch" crossorigin>
+<!-- the handwriting on the sticky notes: loads on the side, never holds up the first picture (room.js switches it on) -->
+<link id="hand" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap">
+<style>
+  html, body { margin: 0; height: 100%; background: #2a1d14; overflow: hidden; font-family: Tahoma, Verdana, sans-serif; }
+  canvas { display: block; position: fixed; inset: 0; width: 100vw; height: 100vh; touch-action: pan-y pinch-zoom; }
+  /* instant still of the room while the 3D scene loads */
+  /* it is the very picture the 3D room is painted with, framed as the camera will frame it (the picture covers 72 degrees, the
+     camera shows 67 of them along the longer side) and toned like the finished frame, so the switch to 3D is hard to see */
+  #poster { position: fixed; inset: 0; overflow: hidden; z-index: 2; transition: opacity 1s ease; }
+  /* the same lens shift as seatLift() in room.js */
+  #poster { --lift: clamp(0px, 30.67vw - 50.02vh, 5.29vw); --lift: clamp(0px, 30.67vw - 50.02dvh, 5.29vw); }
+  #poster img { --s: calc(max(100vw, 100vh) * 1.0977); --s: calc(max(100vw, 100dvh) * 1.0977); position: absolute; left: 50%; top: calc(50% + var(--lift)); width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); filter: url(#tone); }
+  /* the tube is dark until it is powered on, as in the 3D room (corners: the glass seen from the render's own camera, room.json) */
+  #poster i { --s: calc(max(100vw, 100vh) * 1.0977); --s: calc(max(100vw, 100dvh) * 1.0977); position: absolute; left: 50%; top: calc(50% + var(--lift)); width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+              background: #2b3234; clip-path: polygon(39.13% 45.75%, 51.25% 45.8%, 51.22% 54.7%, 39.37% 54.6%); }
+  @supports (-webkit-touch-callout: none) { #poster img { filter: brightness(1.15); } }   /* iPhones draw SVG filters on the processor */
+  #poster::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 70.71% 70.71% at center, transparent 0, rgba(0,0,0,.014) 25%, rgba(0,0,0,.056) 50%, rgba(0,0,0,.127) 75%, rgba(0,0,0,.225) 100%); }
+  #poster.gone { opacity: 0; pointer-events: none; }
+  #loadbar { position: fixed; left: 50%; bottom: max(9vh, 78px); transform: translateX(-50%); z-index: 3; width: 180px; height: 14px; border: 2px solid #c9c2b8;
+             border-radius: 5px; background: rgba(0,0,0,.55); overflow: hidden; transition: opacity .6s; }
+  #loadbar i { position: absolute; top: 2px; bottom: 2px; left: 2px; width: 0; border-radius: 2px; background: linear-gradient(#a9bdff, #2a52e8 55%, #5b7dff); transition: width .25s; }
+  #loadbar.gone { opacity: 0; }
+  #hint { position: fixed; left: 50%; bottom: max(7vh, 70px); transform: translateX(-50%); color: #fff6e6; font-size: 15px; letter-spacing: .04em; z-index: 4;
+          text-shadow: 0 1px 6px #000; opacity: 0; transition: opacity .8s; pointer-events: none; white-space: nowrap; }
+  #hint.on { opacity: .92; animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .55; } }
+  .btn { position: fixed; z-index: 6; color: #fff6e6; font-size: 12px; text-decoration: none; cursor: pointer; font-family: inherit;
+         border: 1px solid rgba(255,246,230,.45); padding: 6px 11px; border-radius: 3px; background: rgba(20,12,6,.55); opacity: .8; }
+  .btn:hover { opacity: 1; }
+  .btn, #note { transition: opacity .25s, visibility .25s; }
+  /* on the way to the monitor and back the buttons step aside: they stand elsewhere on arrival, and used to jump there in plain view */
+  body.riding :is(#under, #skip, #back, #full, #fast, #note, #eggs, #things) { opacity: 0; visibility: hidden; }
+  /* the things in the room for the keyboard: a ring on the thing itself, next to its usual label (room.js puts it there) */
+  #things button { all: unset; position: fixed; left: 0; top: 0; z-index: 6; box-sizing: border-box; width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%; pointer-events: none; }
+  #things button:focus-visible { outline: 2px solid #fff6e6; box-shadow: 0 0 0 4px rgba(20,12,6,.7); }
+  body.zoomed #things { display: none; }
+  .sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .btn:focus-visible, .x:focus-visible, #note button:focus-visible { outline: 2px solid #fff6e6; outline-offset: 2px; opacity: 1; }
+  .btn.wait { opacity: 1; animation: pulse 1.2s ease-in-out infinite; }
+  .asleep #hint { animation-play-state: paused; }
+  #skip { right: 18px; bottom: 16px; }
+  #under { left: 50%; bottom: 16px; transform: translateX(-50%); white-space: nowrap; }
+  body.low #hint { opacity: 0; animation: none; }
+  #back { left: 18px; top: 16px; display: none; }
+  body.zoomed #back { display: block; }
+  #full { right: 18px; top: 16px; display: none; }
+  /* phones: a friendly heads-up that the big screen is the real thing */
+  #note { position: fixed; left: 50%; top: 14px; transform: translateX(-50%); z-index: 6; display: none; align-items: center; gap: 8px; width: max-content; max-width: 92vw; box-sizing: border-box;
+          color: #fff6e6; font-size: 12.5px; line-height: 1.3; padding: 8px 10px 8px 12px; border-radius: 4px; border: 1px solid rgba(255,246,230,.4); background: rgba(20,12,6,.72); }
+  #note button { all: unset; cursor: pointer; box-sizing: border-box; min-width: 40px; min-height: 40px; margin: -8px -9px -8px -10px; text-align: center; opacity: .75; font-size: 14px; }
+  body.phone #note { display: flex; }
+  body.zoomed #note, body.note-off #note { display: none; }
+  body.zoomed.small #full { display: block; }
+  #rot { position: fixed; left: 50%; bottom: 5vh; transform: translateX(-50%); width: max-content; max-width: 92vw; box-sizing: border-box; padding: 8px 12px; border-radius: 4px; background: rgba(20,12,6,.72); text-align: center; color: #fff6e6; font-size: 12px; line-height: 1.4; z-index: 6; display: none; pointer-events: none; }
+  @media (orientation: portrait) { body.zoomed.small #rot { display: block; } }
+  body.small #crt { border-radius: 8px / 7px; }
+  body.zoomed #skip, body.zoomed #under, body.zoomed #hint { display: none; }
+  /* the live site, shown exactly over the CRT glass once the camera has pushed in */
+  #crt { position: fixed; z-index: 5; overflow: hidden; border-radius: 14px / 12px; opacity: 0; pointer-events: none; transition: opacity .12s ease;   /* leaves fast, so it never hangs in the air while the camera pulls back */
+         box-shadow: 0 0 0 2px #0a0b0b; background: #000; }   /* no glow outside the glass: it read as light leaking onto the bezel */
+  #crt.on { opacity: 1; pointer-events: auto; transition: opacity .5s ease; }
+  #crt iframe { border: 0; width: 100%; height: 100%; display: block; background: #000; }
+  #crt .glass { position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+    background: repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0, rgba(0,0,0,0) 2px, rgba(0,0,0,.07) 3px),
+                radial-gradient(ellipse at 50% 45%, rgba(255,255,255,.05) 0, rgba(0,0,0,0) 55%, rgba(0,0,0,.35) 100%);
+    box-shadow: inset 0 0 60px rgba(0,0,0,.55); }
+  /* hover label, small messages */
+  #tip { position: fixed; z-index: 6; pointer-events: none; color: #fff6e6; font-size: 12px; padding: 4px 8px; border-radius: 3px; background: rgba(20,12,6,.82);
+         border: 1px solid rgba(255,246,230,.35); opacity: 0; transition: opacity .15s; white-space: nowrap; }
+  #tip.on { opacity: 1; }
+  #eggs { position: fixed; left: 18px; bottom: 54px; z-index: 6; color: #fff6e6; font-size: 11.5px; opacity: 0; transition: opacity .6s; pointer-events: none; text-shadow: 0 1px 4px #000; letter-spacing: .02em; }
+  #eggs.on { opacity: .7; }
+  body.zoomed #eggs { display: none; }
+  #toast { position: fixed; left: 50%; top: 18vh; transform: translateX(-50%); width: max-content; max-width: min(92vw, 460px); box-sizing: border-box; text-align: center; z-index: 8; color: #fff6e6; font-size: 14px; padding: 9px 14px; border-radius: 4px;
+           background: rgba(20,12,6,.86); border: 1px solid rgba(255,246,230,.4); opacity: 0; transition: opacity .3s; pointer-events: none; }
+  #toast.on { opacity: 1; }
+  /* fast lane button + panel */
+  #fast { left: 18px; bottom: 16px; background: #fff6e6; color: #2a1d14; border-color: #fff6e6; font-weight: bold; opacity: .95; }
+  #fast:hover { opacity: 1; background: #fff; }
+  body.zoomed #fast { left: auto; right: 18px; bottom: auto; top: 16px; }
+  body.zoomed.small #fast { top: 64px; }
+  .veil { position: fixed; inset: 0; z-index: 9; display: none; align-items: center; justify-content: center; background: rgba(12,7,4,.72); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); padding: 16px; box-sizing: border-box; }
+  .veil.on { display: flex; }
+  .x { all: unset; cursor: pointer; box-sizing: border-box; position: absolute; top: 8px; right: 8px; min-width: 40px; min-height: 40px; line-height: 40px; text-align: center; font-size: 18px; color: inherit; opacity: .7; }
+  .x:hover { opacity: 1; }
+  #lane-card { position: relative; width: min(640px, 100%); max-height: 100%; overflow: auto; box-sizing: border-box; padding: 26px 28px 24px; border-radius: 8px;
+               background: #fbf6ec; color: #2a1d14; box-shadow: 0 20px 70px rgba(0,0,0,.6); font-family: Tahoma, Verdana, sans-serif; }
+  /* stays in the corner while the panel scrolls (on a phone it is several screens long) */
+  #lane-card .x { display: block; position: sticky; top: 8px; right: auto; z-index: 1; width: 40px; margin: -18px -20px -22px auto; border-radius: 4px; background: #fbf6ec; color: #5a4a3a; opacity: 1; }
+  #lane-card .x:hover { color: #000; }
+  #lane-card h1 { margin: 0 34px 2px 0; font-size: 26px; letter-spacing: -.01em; }
+  #lane-card .role { margin: 0 0 12px; font-size: 13px; color: #8a4a12; font-weight: bold; }
+  #lane-card .about { margin: 0 0 16px; font-size: 14px; line-height: 1.5; }
+  #lane-card h2 { margin: 20px 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: #7a6a58; }
+  #lane-card .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  #lane-card .go { all: unset; cursor: pointer; box-sizing: border-box; font-size: 13px; padding: 9px 14px; border-radius: 4px; border: 1px solid #2a1d14; color: #2a1d14; text-align: center; }
+  #lane-card .go:hover { background: #2a1d14; color: #fbf6ec; }
+  #lane-card .go.primary { background: #2a52e8; border-color: #2a52e8; color: #fff; font-weight: bold; }
+  #lane-card .go.primary:hover { background: #1d3fc0; }
+  #lane-card .go.wide { display: block; width: 100%; margin-top: 14px; }
+  #lane-card .go:focus-visible, #lane-card .card:focus-visible, #lane-card .x:focus-visible { outline: 2px solid #2a52e8; outline-offset: 2px; }
+  #lane-card .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  #lane-card .card { all: unset; cursor: pointer; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; padding: 11px 12px; border-radius: 6px; background: #fff; border: 1px solid #e2d6c2; }
+  #lane-card .card:hover { border-color: #2a52e8; }
+  #lane-card .card .pic { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; margin-bottom: 4px; background: #e2d6c2; }
+  #lane-card .card .cat { font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; color: #8a4a12; }
+  #lane-card .card strong { font-size: 14px; line-height: 1.25; }
+  #lane-card .card .desc { font-size: 12px; line-height: 1.4; color: #5a4a3a; flex: 1; }
+  #lane-card .card .open { font-size: 11.5px; color: #2a52e8; margin-top: 4px; }
+  @media (max-width: 560px) { #lane-card { padding: 22px 18px 18px; } #lane-card .cards { grid-template-columns: 1fr; } #lane-card h1 { font-size: 22px; } #lane-card .x { margin: -14px -10px -26px auto; } }
+  /* lightbox for the work on the wall */
+  #lb { flex-direction: column; gap: 10px; color: #fff6e6; }
+  #lb-img { max-width: min(92vw, 720px); max-height: 72vh; max-height: min(72vh, calc(100dvh - 160px)); transition: opacity .15s; border-radius: 3px; box-shadow: 0 18px 60px rgba(0,0,0,.7); background: #fff; }
+  @media (max-width: 560px) { #lb-img { max-height: min(72vh, calc(100dvh - 228px)); } }   /* leaves room above a tall picture for the close button */
+  #lb-t { font-size: 17px; font-weight: bold; text-align: center; }
+  #lb-d { font-size: 12.5px; opacity: .8; text-align: center; margin-top: 2px; }
+  #lb-l { color: #ffd38a; font-size: 13.5px; font-weight: bold; padding: 4px 8px; }
+  #lb .nav { display: flex; gap: 8px; align-items: center; }
+  #lb .btn { position: static; white-space: nowrap; }
+  #fade { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 7; transition: opacity .4s ease; }
+  /* fingers need bigger buttons; small phones less space around them */
+  @media (pointer: coarse) {
+    .btn { min-height: 40px; }
+    #lane-card .go { padding: 12px 14px; }
+    #eggs { bottom: 98px; }
+  }
+  @media (max-width: 400px) { .btn { padding: 6px 8px; } #skip { right: 10px; } #fast { left: 10px; } }
+  @media (max-width: 345px) { body:not(.zoomed) :is(#fast, #skip) { font-size: 11px; padding: 6px; } }      /* the smallest phones: side by side, not on top of each other */
+  /* phone on its side: the buttons stay in the margins beside the glass (4:3, 94% of the height), never on top of it */
+  @media (orientation: landscape) {
+    body.zoomed.small .btn { box-sizing: border-box; max-width: max(76px, calc((100vw - 125.4vh) / 2 - 20px)); }
+    body.zoomed.small #back { left: 10px; } body.zoomed.small #full, body.zoomed.small #fast { right: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) { #hint.on, .btn.wait { animation: none; } }
+</style>
 </head>
-<body><a href="https://darsh-xp.vercel.app/">Open Darsh's portfolio</a></body>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="tone" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="gamma" exponent=".8"/><feFuncG type="gamma" exponent=".8"/><feFuncB type="gamma" exponent=".8"/></feComponentTransfer></filter></svg>
+  <main>
+  <h1 class="sr">Darsh Soni’s room</h1>
+  <div id="poster"><picture><!-- opt-poster --><source type="image/avif" media="(pointer: coarse) and (max-width: 620px), (pointer: coarse) and (max-width: 900px) and (max-height: 620px)" srcset="/room/opt/aPhone.16283750ab.avif"><source type="image/avif" srcset="/room/opt/a.1ff576a425.avif"><!-- /opt-poster --><img src="/room/projA.jpg" fetchpriority="high" alt="Darsh Soni's desk: a 90s computer in a bedroom at dusk, with robots around it"></picture><i></i></div>
+  <div id="loadbar"><i></i></div>
+  <div id="hint">Click the computer to power on</div>
+  <button id="under" class="btn" hidden>Look under the desk ↓</button>
+  <button id="skip" class="btn">Skip to portfolio ›</button>
+  <button id="back" class="btn">‹ Back to room</button>
+  <button id="full" class="btn">Full screen ⤢</button>
+  <button id="fast" class="btn">In a hurry? Résumé + top work</button>
+  <div id="things" role="group" aria-label="Things in the room"></div>
+  <div id="eggs"></div>
+  <div id="tip"></div>
+  <div id="toast" role="status"></div>
+  <div id="lane" class="veil" role="dialog" aria-modal="true" aria-label="Résumé and top work">
+    <div id="lane-card"><button id="lane-x" class="x" aria-label="Close">✕</button><div id="lane-body"><p>Loading…</p></div></div>
+  </div>
+  <div id="lb" class="veil" role="dialog" aria-modal="true" aria-label="Artwork">
+    <button id="lb-x" class="x" aria-label="Close">✕</button>
+    <img id="lb-img" alt="">
+    <div><div id="lb-t"></div><div id="lb-d"></div></div>
+    <a id="lb-l" target="_blank" rel="noopener" hidden></a>
+    <div class="nav"><button id="lb-prev" class="btn">‹ Previous</button><button id="lb-more" class="btn">More work on the computer ›</button><button id="lb-next" class="btn">Next ›</button></div>
+  </div>
+  <div id="rot">Turn your phone sideways for a bigger screen.<br>Best experienced on a laptop or desktop.</div>
+  <div id="note"><span>Best on a laptop or desktop. This is the pocket version.</span><button id="note-x" aria-label="Dismiss">✕</button></div>
+  <div id="crt" inert><div class="glass"></div></div>
+  <div id="fade"></div>
+  </main>
+  <noscript><p style="color:#fff">Darsh Soni: AI, robotics and web tools. <a href="/desk?desktop=1" style="color:#9cf">Open the portfolio</a></p></noscript>
+  <script>
+    // a click made while the room is still loading is kept, and carried out the moment the room can answer it (room.js)
+    window.__early = [];
+    addEventListener('click', window.__earlyFn = function (e) { var b = e.target.closest('button, a');
+      if (window.__roomFailed) { if (b && b.id === 'skip') location.href = '/desk?desktop=1'; else if (b && b.id === 'fast' && !window.__lane) location.href = '/desk?open=resume'; return; }
+      if (b && (b.id === 'note-x' || window.__dxRoom || (window.__lane && b.closest('#fast, #lane')))) return;
+      if (b) { b.classList.add('wait'); b.setAttribute('aria-busy', 'true'); }
+      window.__early = [{ el: b, x: e.clientX, y: e.clientY }]; }, true);
+    // the 3D room cannot start (no WebGL, or a file did not arrive): say so, and let the buttons lead to the portfolio itself
+    window.__fail = function () {
+      if (window.__ready || window.__roomFailed) return; window.__roomFailed = true;
+      document.getElementById('loadbar').classList.add('gone');
+      var h = document.getElementById('hint'); h.textContent = 'The 3D room could not load. The portfolio still can.'; h.classList.add('on');
+      var q = (window.__early[0] || {}).el; if (q) q.click();
+    };
+    // (only our own files count: errors of browser extensions arrive here too)
+    addEventListener('unhandledrejection', function (e) { if (!/-extension:\/\//.test(e.reason && e.reason.stack || '')) window.__fail(); });
+    addEventListener('error', function (e) { if (e.message && (e.filename || '').indexOf(location.origin) === 0) window.__fail(); });
+  </script>
+  <script type="module" src="/room/room.js" onerror="__fail()"></script>
+</body>
 </html>

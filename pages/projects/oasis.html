@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oasis / AquaSentinel - Darsh Soni</title>
+<meta name="description" content="A hostel water tank that reports its own leaks.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/oasis">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Oasis / AquaSentinel - Darsh Soni">
+<meta property="og:description" content="A hostel water tank that reports its own leaks.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/oasis">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/oasis.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b7285">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#0b7285">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/nl-to-er">Back: Plain English to ER Diagram</a><a href="/projects/netflix-clone">Next: Netflix Clone</a></nav></header>
+<main>
+<div class="head">
+<h1>Oasis / AquaSentinel</h1>
+<p class="line">A hostel water tank that reports its own leaks.</p>
+<p class="go"><button type="button" class="btn play" data-open="bench" data-arg="tank">Poke a hole in the bucket</button><a class="btn" href="https://github.com/Darshcmd/oasis" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div>
+<div class="top">
+<figure class="hero"><a href="/data/photos/oasis-rig.jpg" data-zoom><img src="/data/photos/oasis-rig.jpg" alt="A blue bucket next to a chair that holds the board and its wires" width="1280" height="720" decoding="async"></a><figcaption>The bucket rig</figcaption></figure>
+<div class="story">
+<p>An ESP32 watches level, dissolved solids and temperature, and switches the pump. A small Node bridge reads its serial port and pushes each frame to a React dashboard, with alerts through Firebase when something leaks or the water turns bad.</p>
+<p>Tested on the finest laboratory equipment available: one blue bucket and a chair.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Board</th><td>ESP32</td></tr><tr><th scope="row">Measures</th><td>level, TDS, temperature, leaks</td></tr><tr><th scope="row">Dashboard</th><td>React, WebSocket, Firebase</td></tr><tr><th scope="row">Built for</th><td>Solve-a-thon, Team Oasis</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>ESP32 prints a sensor frame</li><li>Node bridge parses it</li><li>WebSocket to the dashboard</li><li>Firebase stores it and sends the alert</li></ol>
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="wide"><a href="/data/photos/oasis-card.jpg" data-zoom><img src="/data/photos/oasis-card.jpg" alt="Team Oasis" width="1500" height="841" loading="lazy" decoding="async"></a><figcaption>Team Oasis</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

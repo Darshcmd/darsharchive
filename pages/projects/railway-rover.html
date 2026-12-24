@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Railway Crack &amp; Obstacle Rover - Darsh Soni</title>
+<meta name="description" content="A rover that looks for cracks and people on the track. Patent filed.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/railway-rover">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Railway Crack &amp; Obstacle Rover - Darsh Soni">
+<meta property="og:description" content="A rover that looks for cracks and people on the track. Patent filed.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/railway-rover">
+<meta property="og:image" content="https://darsh.is-a.dev/data/covers/railway-rover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#234b7a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#234b7a">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/glovecare">Back: GloveCare</a><a href="/projects/robotic-arm">Next: Robotic Arm</a></nav></header>
+<main>
+<div class="head">
+<h1>Railway Crack &amp; Obstacle Rover</h1>
+<p class="line">A rover that looks for cracks and people on the track. Patent filed.</p>
+<p class="go"><button type="button" class="btn play" data-open="bench" data-arg="rover">Drive the rover here</button><button type="button" class="btn play" data-open="runner">Play Track Run</button><a class="btn" href="https://youtu.be/V3Xvfi5Uw5U" target="_blank" rel="noopener">Watch on YouTube</a><a class="btn" href="https://github.com/Darshcmd/Railway" target="_blank" rel="noopener">Source on GitHub</a><a class="btn" href="https://github.com/Darshcmd/railway-detection-system" target="_blank" rel="noopener">Detection system on GitHub</a></p>
+</div>
+<div class="top">
+<figure class="film"><a class="yt" href="https://www.youtube.com/watch?v=V3Xvfi5Uw5U" data-yt="V3Xvfi5Uw5U" target="_blank" rel="noopener" aria-label="Play the Railway Crack &amp; Obstacle Rover video"><img src="/data/photos/railway.jpg" alt="" decoding="async"><span aria-hidden="true">Play the video</span></a><figcaption>The rover working.</figcaption></figure>
+<div class="story">
+<p>A four-wheel rover that carries more than one way to notice trouble. A YOLOv8 model tracks people and objects, a segmentation model marks cracks, and the MPU6050, infrared and ultrasonic sensors on board add what a camera can't see.</p>
+<p>The software also works from a webcam, a photo or a recorded video, and writes back an annotated copy with its alerts, plus the results as JSON, ready for an edge device.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">Status</th><td>patent filed</td></tr><tr><th scope="row">Vision</th><td>YOLOv8 + crack segmentation</td></tr><tr><th scope="row">Sensors</th><td>MPU6050, IR, ultrasonic</td></tr><tr><th scope="row">Output</th><td>automatic alerts, annotated video, JSON</td></tr><tr><th scope="row">Power</th><td>18650 cells</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Camera and sensors read the track</li><li>YOLOv8 finds people and objects</li><li>Segmentation outlines cracks</li><li>Alert raised, frame saved</li></ol>
+<h2>Photos and drawings</h2>
+<div class="shots"><figure class="wide"><a href="/data/photos/railway.jpg" data-zoom><img src="/data/photos/railway.jpg" alt="The rover from above: four wheels, batteries, circuit boards and many loose wires" width="1000" height="562" loading="lazy" decoding="async"></a><figcaption>All of it, on the floor of the lab</figcaption></figure></div>
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

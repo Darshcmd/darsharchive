@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<link rel="preconnect" href="https://darsh-xp.vercel.app" crossorigin>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darsh Soni · AI, Robotics &amp; things that move · Darsh XP</title>
+<meta name="description" content="Darsh Soni builds robots, AI and web tools at VIT Chennai. Browse the résumé, every project and the contact details on a playful 3D desktop.">
+<meta name="author" content="Darsh Soni">
+<meta name="theme-color" content="#245edc">
+<link rel="canonical" href="https://darsh.is-a.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Darsh XP">
+<meta property="og:title" content="Darsh Soni · AI, Robotics &amp; things that move">
+<meta property="og:description" content="A portfolio you can click around: résumé, every project, games, music and a way to say hello, on a voxel desktop floating over a grassy hill.">
+<meta property="og:url" content="https://darsh.is-a.dev/">
+<meta property="og:image" content="https://darsh.is-a.dev/room/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://darsh.is-a.dev/room/og.jpg">
+<meta name="twitter:title" content="Darsh Soni · Darsh XP">
+<meta name="twitter:description" content="Robots, AI and web tools, on a desktop you can click around.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23f7f3e6'/%3E%3Crect x='1' y='1' width='6' height='6' fill='%233f86e6'/%3E%3Crect x='9' y='1' width='6' height='6' fill='%2386b8ef'/%3E%3Crect x='12' y='3' width='2' height='2' fill='%23ffd23a'/%3E%3Crect x='1' y='9' width='6' height='6' fill='%234a9f22'/%3E%3Crect x='9' y='9' width='6' height='6' fill='%232f7d22'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="xp.css">
+<script>
+  // which screen to paint first: boot (first visit) / login (returning) / direct (deep link) / shot (hero render)
+  (function () {
+    var q = location.search, mode = 'boot';
+    try { if (localStorage.getItem('dx.seen')) mode = 'login'; } catch (_) {}
+    if (/[?&](open|desktop)\b/.test(q)) mode = 'direct';
+    if (/[?&]shot\b/.test(q)) mode = 'shot';
+    window.__dxMode = mode;
+    document.documentElement.className = 'dx-mode-' + mode + (mode === 'boot' || mode === 'direct' ? ' dx-wait' : '');
+    if (mode === 'boot') {
+      var skip = function () { window.__dxSkip = true; };
+      addEventListener('pointerdown', skip, { once: true }); addEventListener('keydown', skip, { once: true });
+    }
+  })();
+  // no 3D here (WebGL is off or missing), or the program did not arrive: show the page's own summary as a plain, readable page
+  window.__dxPlain = function (why) {
+    var q = new URLSearchParams(location.search).get('open') || '', m = /^project:([a-z0-9-]+)$/.exec(q);
+    if (m && window.parent === window) { location.replace('/projects/' + m[1]); return; }      // that project has a page of its own
+    document.documentElement.className = 'dx-plain';
+    var page = document.getElementById('dx-seo'), note = document.createElement('p'); if (page.dataset.plain) return; page.dataset.plain = '1';
+    page.className = ''; note.className = 'plain-note'; note.textContent = why; page.insertBefore(note, page.firstChild);
+    page.querySelectorAll('a[href^="/desk?open="]').forEach(function (a) { if (/resume/.test(a.href)) a.href = '/data/Darsh_Soni_CV.pdf'; else a.parentNode.remove(); });      // the others need the desktop
+  };
+  // ?shot: surface every failure visibly so a screenshot can't hide it
+  (function () {
+    if (!/[?&]shot\b/.test(location.search)) return;
+    function box() {
+      var b = document.getElementById('errbox');
+      if (!b) { b = document.createElement('pre'); b.id = 'errbox'; (document.body || document.documentElement).appendChild(b); }
+      return b;
+    }
+    window.__dxErr = function (t) { box().textContent += t + '\n'; };
+    window.onerror = function (m, s, l, c, e) { window.__dxErr('ERROR: ' + m + ' @ ' + s + ':' + l + ':' + c + (e && e.stack ? '\n' + e.stack : '')); };
+    window.addEventListener('unhandledrejection', function (e) { var r = e.reason; window.__dxErr('REJECTION: ' + (r && (r.stack || r.message) || r)); });
+    var ce = console.error.bind(console);
+    console.error = function () { try { window.__dxErr('console.error: ' + Array.prototype.map.call(arguments, String).join(' ').slice(0, 1200)); } catch (_) {} ce.apply(null, arguments); };
+    setTimeout(function () { if (!window.__dxReady) window.__dxErr('NOT READY after 10s (module never finished)'); }, 10000);
+  })();
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "/vendor/three-0.187.0/build/three.module.min.js",
+  "three/addons/": "/vendor/three-0.187.0/examples/jsm/"
+} }
+</script>
+<link rel="modulepreload" href="lib/boot.js">
+<link rel="modulepreload" href="lib/icons.js">
+<link rel="modulepreload" href="lib/cursors.js">
+<link rel="modulepreload" href="sprites.js">
+<link rel="modulepreload" href="main.js">
+<link rel="modulepreload" href="world.js">
+<link rel="modulepreload" href="wm.js">
+<link rel="modulepreload" href="shell.js">
+<link rel="modulepreload" href="lib/sound.js">
+<link rel="modulepreload" href="lib/site.js">
+<link rel="modulepreload" href="apps/index.js">
+<link rel="modulepreload" href="apps/snake.icon.js">
+<link rel="modulepreload" href="apps/inbox.icon.js">
+<link rel="modulepreload" href="apps/reversi.icon.js">
+<link rel="modulepreload" href="apps/typer.icon.js">
+<link rel="modulepreload" href="apps/arm.icon.js">
+<link rel="modulepreload" href="apps/braille.icon.js">
+<link rel="modulepreload" href="apps/bench.icon.js">
+<link rel="modulepreload" href="apps/blocks.icon.js">
+<link rel="modulepreload" href="apps/terminal.icon.js">
+<link rel="modulepreload" href="apps/archive.icon.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/build/three.module.min.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/build/three.core.min.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/renderers/CSS3DRenderer.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/geometries/RoundedBoxGeometry.js">
+<link rel="modulepreload" href="lib/post.js">
+<link rel="modulepreload" href="lib/slim.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/postprocessing/Pass.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/postprocessing/UnrealBloomPass.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/shaders/CopyShader.js">
+<link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/shaders/LuminosityHighPassShader.js">
+</head>
+<body>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div id="css3d-labels"></div>
+  <div id="css3d"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="taskbar" role="toolbar" aria-label="Taskbar"></div>
+  <div id="grain" aria-hidden="true"></div>
+  <div id="crt" aria-hidden="true"></div>
+
+  <!-- boot (first visit): doubles as the loader while the world is built -->
+  <div id="dx-boot" class="dx-screen" aria-label="Darsh XP is starting">
+    <div class="boot-center">
+      <div class="dx-flag" aria-hidden="true"></div>
+      <div class="boot-mark">
+        <div class="boot-owner">Darsh Soni<sup>®</sup></div>
+        <div class="wordmark"><span class="wm-name">Darsh</span><span class="wm-xp">xp</span></div>
+      </div>
+      <div class="boot-bar" role="progressbar" aria-label="Loading"><div class="boot-blocks"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="boot-copy">Copyright © 2026 Darsh Soni</div>
+    <div class="boot-foot">Portfolio Edition</div>
+    <div class="boot-skip">Click or press any key to skip</div>
+  </div>
+
+  <!-- login (returning visitors land here) -->
+  <div id="dx-login" class="dx-screen" aria-label="Welcome">
+    <div class="login-top"></div>
+    <div class="login-mid">
+      <div class="login-left">
+        <div class="dx-logo small" aria-hidden="true"></div>
+        <div class="wordmark"><span class="wm-name">Darsh</span><span class="wm-xp">xp</span></div>
+        <div class="wm-tag">AI · Software · Robotics</div>
+        <p class="login-hint">To begin, click Darsh Soni to log in</p>
+      </div>
+      <div class="login-divider" aria-hidden="true"></div>
+      <div class="login-right">
+        <button class="user-tile" id="dx-user" type="button">
+          <span class="user-pic"><span class="dx-avatar"></span></span>
+          <span class="user-text"><span class="user-name">Darsh Soni</span><span class="user-role">AI · Software · Robotics</span></span>
+        </button>
+        <div class="tod-chooser" role="radiogroup" aria-label="Time of day on the hill">
+          <button type="button" class="tod-pick" role="radio" data-tod="day" aria-checked="false"><span class="tp-ico" data-ico="sun"></span>Day</button>
+          <button type="button" class="tod-pick" role="radio" data-tod="sunset" aria-checked="false"><span class="tp-ico" data-ico="sunset"></span>Sunset</button>
+          <button type="button" class="tod-pick" role="radio" data-tod="night" aria-checked="false"><span class="tp-ico" data-ico="moon"></span>Night</button>
+        </div>
+      </div>
+    </div>
+    <div class="login-bot">
+      <button class="login-off" id="dx-login-off" type="button"><span class="off-ico"></span>Turn off Darsh XP</button>
+      <span class="login-note">After you log in, my résumé is one double-click away.</span>
+    </div>
+  </div>
+
+  <!-- after the user tile: XP-style "Welcome" while the desktop gets ready -->
+  <div id="dx-welcome" class="dx-screen" aria-live="polite">
+    <div class="login-top"></div>
+    <div class="welcome-mid"><div class="welcome-word">welcome</div><div class="welcome-sub">Loading your personal settings…</div></div>
+    <div class="login-bot"></div>
+  </div>
+
+  <!-- deep links: a quiet cover while the world loads -->
+  <div id="dx-direct" class="dx-screen" aria-hidden="true"><div class="direct-msg">Loading Darsh XP…</div></div>
+
+  <!-- summary for search engines, screen readers and no-JS visitors -->
+  <main id="dx-seo" class="sr-only">
+    <h1>Darsh Soni</h1>
+    <p>AI and robotics student who builds software and robots. Based in Chennai, India.</p>
+    <p>Computer science student (AI and Robotics) at VIT Chennai. AI research intern with a glacier-forecasting manuscript under review, a patent filed for a railway inspection rover, and free tools such as IHateResume. Projects include a robotic arm that copies yours, a box that teaches Braille, two camera eyes that remember, and a teleprompter in the MacBook notch.</p>
+    <nav aria-label="Portfolio">
+      <ul>
+        <li><a href="/desk?open=resume">My résumé</a></li>
+        <li><a href="/desk?open=projects">My projects</a></li>
+        <li><a href="/desk?open=about">About me</a></li>
+        <li><a href="/projects/prosthetic-eyes">Prosthetic Eyes / EGO</a></li>
+        <li><a href="/projects/darsh-archive">Darsh Archive</a></li>
+        <li><a href="/projects/ihateresume">IHateResume</a></li>
+        <li><a href="/projects/peeka">Peeka</a></li>
+        <li><a href="/projects/pingbot">PingBot</a></li>
+        <li><a href="/projects/glacier">Forecasting Glacier Speed</a></li>
+        <li><a href="/projects/braillearn">BRAILLEARN: Braille Tutor</a></li>
+        <li><a href="/projects/glovecare">GloveCare</a></li>
+        <li><a href="/projects/railway-rover">Railway Crack &amp; Obstacle Rover</a></li>
+        <li><a href="/projects/robotic-arm">Robotic Arm</a></li>
+        <li><a href="/projects/better-google-maps">BetterGoogleMaps</a></li>
+        <li><a href="/projects/nl-to-er">Plain English to ER Diagram</a></li>
+        <li><a href="/projects/oasis">Oasis / AquaSentinel</a></li>
+        <li><a href="/projects/netflix-clone">Netflix Clone</a></li>
+        <li><a href="/projects/saheli">Saheli</a></li>
+        <li><a href="/projects/mess-management">Mess Management System</a></li>
+        <li><a href="/projects/cessna-210">Cessna 210 in OpenVSP</a></li>
+        <li><a href="/projects/lan-chat">LAN Chat</a></li>
+        <li><a href="/projects/port-scanner">Port Scanner</a></li>
+        <li><a href="/projects/blocks">Falling Blocks</a></li>
+        <li><a href="/projects/indrasolar">IndraSolar</a></li>
+        <li><a href="/projects/cobots">PiperX, LIMO &amp; TurtleBot</a></li>
+        <li><a href="/desk?open=contact">Contact me</a></li>
+        <li><a href="/desk?open=music">My music</a></li>
+        <li><a href="https://www.linkedin.com/in/darshsoni04" rel="me">LinkedIn</a></li>
+        <li><a href="mailto:darsh.codes@gmail.com">darsh.codes@gmail.com</a></li>
+      </ul>
+    </nav>
+  </main>
+  <noscript>
+    <div class="noscript">
+      <h1>Darsh Soni</h1>
+      <p>AI · Software · Robotics · Chennai, India</p>
+      <p>This portfolio is a 3D desktop and needs JavaScript. Meanwhile: <a href="https://www.linkedin.com/in/darshsoni04">LinkedIn</a> · <a href="mailto:darsh.codes@gmail.com">Email</a></p>
+    </div>
+  </noscript>
+
+  <script type="module" src="lib/boot.js"></script>
+  <script type="module" src="main.js" onerror="window.__dxErr ? window.__dxErr('module script failed to load') : window.__dxPlain('The desktop could not be loaded, so here is everything as a simple page.')"></script>
+</body>
+</html>

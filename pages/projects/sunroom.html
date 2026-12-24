@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && location.hostname === 'darsh.is-a.dev') location.protocol = 'https:';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunroom - Darsh Soni</title>
+<meta name="description" content="A photo wall with no server behind it.">
+<link rel="canonical" href="https://darsh.is-a.dev/projects/sunroom">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sunroom - Darsh Soni">
+<meta property="og:description" content="A photo wall with no server behind it.">
+<meta property="og:url" content="https://darsh.is-a.dev/projects/sunroom">
+<meta property="og:image" content="https://darsh.is-a.dev/room/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f76707">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/projects/project.css">
+</head>
+<body style="--c:#f76707">
+<header class="bar"><a class="home" href="/" target="_top">darsh.xp</a><nav aria-label="Projects"><a href="/projects/cobots">Back: PiperX, LIMO &amp; TurtleBot</a><a href="/projects/prosthetic-eyes">Next: Prosthetic Eyes / EGO</a></nav></header>
+<main>
+<div class="head">
+<h1>Sunroom</h1>
+<p class="line">A photo wall with no server behind it.</p>
+<p class="go"><a class="btn" href="https://github.com/Darshcmd/Sunroom" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div>
+<div class="top">
+
+<div class="story">
+<p>Upload a photo, and a chain of AWS services wakes up, makes three sizes, hangs it on a shared wall and emails you when it is done. Nothing runs in between. I built it to learn how event-driven systems fit together.</p>
+<table><caption>Details</caption><tbody><tr><th scope="row">On AWS</th><td>S3, Lambda, API Gateway, Cognito, SNS</td></tr><tr><th scope="row">Defined in</th><td>SAM / CloudFormation</td></tr><tr><th scope="row">Always-on servers</th><td>0</td></tr></tbody></table>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Photo lands in a private bucket</li><li>An event wakes the resizer</li><li>Three sizes saved</li><li>Wall updated, email sent</li></ol>
+
+
+</main>
+<script src="/projects/project.js"></script>
+</body>
+</html>

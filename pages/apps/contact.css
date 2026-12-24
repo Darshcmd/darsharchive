@@ -1,0 +1,55 @@
+/* Mail / Contact Me (apps-owned). Scoped under .app-contact */
+.app-contact .ct-form { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 5px; padding: 8px 8px 8px 6px; margin: 0; }
+.app-contact .ct-row { display: flex; align-items: center; gap: 6px; flex: none; }
+.app-contact .ct-label { width: 52px; flex: none; text-align: right; font: 11px Tahoma, Verdana, sans-serif; color: #000; }
+.app-contact .ct-row .xp-input { flex: 1; height: 23px; padding: 3px 6px; font-size: 12px; }
+.app-contact .ct-to { display: flex; align-items: center; background: #f4f3ec; border-color: #a5b5c8; padding: 1px 4px !important; }
+.app-contact .ct-chip {
+  display: inline-flex; align-items: center; height: 17px; padding: 0 7px; border-radius: 2px;
+  min-width: 0; gap: 6px; white-space: nowrap;
+  font: 12px Tahoma, Verdana, sans-serif; color: #000; background: linear-gradient(180deg, #f2f6ff, #dde7fb); border: 1px solid #b8c9ee;
+}
+.app-contact .ct-mail { min-width: 0; overflow: hidden; text-overflow: ellipsis; color: #0b3c9c; -webkit-user-select: text; user-select: text; }
+.app-contact .ct-to { min-width: 0; }
+.app-contact .ct-copy { flex: none; min-width: 62px; padding: 0 8px; }
+.app-contact .kx-status-part.ct-over { color: #b0250d; font-weight: bold; }
+.app-contact .ct-body { flex: 1; min-height: 60px; display: flex; margin-left: 4px; }
+.app-contact .ct-msg { flex: 1; width: 100%; min-height: 0; resize: none; font: 12px/1.5 Tahoma, Verdana, sans-serif; padding: 6px 8px; }
+.app-contact .ct-hp { position: absolute !important; left: -10000px !important; top: auto; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.app-contact.ct-sending .ct-form { opacity: .7; pointer-events: none; }
+.app-contact.ct-sending .kx-status-part.flex::before {
+  content: ""; display: inline-block; width: 60px; height: 9px; margin-right: 8px; vertical-align: -1px;
+  border: 1px solid #8a9bb5; background: repeating-linear-gradient(90deg, #3bb33b 0 7px, transparent 7px 9px) #fff;
+  background-size: 18px 100%; animation: ctbar 0.9s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) { .app-contact.ct-sending .kx-status-part.flex::before { animation: none; } }
+@keyframes ctbar { to { background-position: 18px 0; } }
+.app-contact .kx-tool[title="LinkedIn profile"] { margin-left: 0; }
+/* every other place to find Darsh */
+.app-contact .ct-links { flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px 6px; margin: 0 8px 8px 10px; padding: 6px; border: 1px solid #d0d0bf; border-radius: 3px; background: #f7f6ee; }
+.app-contact .ct-link { display: flex; align-items: center; gap: 7px; min-width: 0; min-height: 32px; padding: 2px 6px; border: 1px solid transparent; border-radius: 3px; color: #0b3c9c; text-decoration: none; }
+.app-contact .ct-link:hover { border-color: #b8c9ee; background: #fff; } .app-contact .ct-link:focus-visible { outline: 1px dotted #000; outline-offset: -2px; background: #fff; }
+.app-contact .ct-link:first-child { grid-column: span 2; }
+.app-contact .ct-link-ico { flex: none; width: 16px; height: 16px; fill: #215dc6; } .app-contact .ct-link-ico svg { display: block; }
+.app-contact .ct-link-text { min-width: 0; } .app-contact .ct-link b, .app-contact .ct-link small { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: 11px/1.25 Tahoma, Verdana, sans-serif; } .app-contact .ct-link b { font-weight: bold; } .app-contact .ct-link small { color: #55534a; }
+.app-contact { container-type: inline-size; container-name: kxcontact; }
+@container kxcontact (max-width: 470px) {
+  .app-contact .kx-tool:not(:first-child) .kx-tool-label { display: none; }
+  .app-contact .ct-label { width: 46px; }
+  .app-contact .ct-name { display: none; }
+  .app-contact .ct-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .app-contact .ct-link { min-height: 40px; }
+}
+@container kxcontact (max-width: 300px) { .app-contact .ct-links { grid-template-columns: minmax(0, 1fr); } .app-contact .ct-link:first-child { grid-column: auto; } }
+/* phones: 16px fields so the page does not zoom when one is tapped */
+.dx-mobile .app-contact .ct-label { font-size: 12px; }
+.dx-mobile .app-contact .ct-row .xp-input { height: 40px; font-size: 16px; }
+.dx-mobile .app-contact .ct-to { height: 32px; }
+.dx-mobile .app-contact .ct-chip { height: 24px; font-size: 14px; }
+.dx-mobile .app-contact .ct-msg { font-size: 16px; line-height: 1.4; }
+.dx-mobile .app-contact .ct-link :is(b, small) { font-size: 12px; }
+/* a small phone, one on its side, or with the keyboard up: the window scrolls, so the message box keeps its size */
+@media (max-height: 700px) {
+  .dx-mobile .app-contact { overflow-y: auto; }
+  .dx-mobile .app-contact .ct-form { flex: none; } .dx-mobile .app-contact .ct-msg { height: 120px; flex: 1; }
+}
