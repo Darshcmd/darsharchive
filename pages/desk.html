@@ -82,6 +82,9 @@
 <link rel="modulepreload" href="lib/site.js">
 <link rel="modulepreload" href="apps/index.js">
 <link rel="modulepreload" href="apps/snake.icon.js">
+<link rel="modulepreload" href="apps/runner.icon.js">
+<link rel="modulepreload" href="apps/flutter.icon.js">
+<link rel="modulepreload" href="apps/guestbook.icon.js">
 <link rel="modulepreload" href="apps/inbox.icon.js">
 <link rel="modulepreload" href="apps/reversi.icon.js">
 <link rel="modulepreload" href="apps/typer.icon.js">
@@ -101,6 +104,18 @@
 <link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/postprocessing/UnrealBloomPass.js">
 <link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/shaders/CopyShader.js">
 <link rel="modulepreload" href="/vendor/three-0.187.0/examples/jsm/shaders/LuminosityHighPassShader.js">
+<meta name="build" content="19ee29a551be">
+<script>
+// the copy at darsh.is-a.dev keeps its files for the next visit (sw.js); starts when the page is up and idle
+(function () {
+  var sw = navigator.serviceWorker, h = location.hostname;
+  if (!sw || !(h === 'darsh.is-a.dev' || (h === 'localhost' && /[?&]sw\b/.test(location.search)))) return;
+  var tell = function () { if (sw.controller) sw.controller.postMessage({ build: '19ee29a551be', files: performance.getEntriesByType('resource').filter(function (r) { return r.name.indexOf(location.origin + '/') === 0; }).map(function (r) { return r.name.slice(location.origin.length); }) }); };
+  var go = function () { sw.addEventListener('controllerchange', tell); sw.register('/sw.js', { updateViaCache: 'none' }).then(tell, function () {}); };
+  var n = 0, look = function () { if (!(window.__ready || window.__dxReady) && n++ < 30) return setTimeout(look, 1000); setTimeout(function () { (window.requestIdleCallback || setTimeout)(go); }, 3000); };
+  if (document.readyState === 'complete') look(); else addEventListener('load', look, { once: true });
+})();
+</script>
 </head>
 <body>
   <canvas id="gl" aria-hidden="true"></canvas>
