@@ -25,7 +25,7 @@
 </script>
 
 <svelte:head>
-    <link rel="canonical" href={`https://darsh.is-a.dev${page.url.pathname === "/" ? "/" : page.url.pathname.replace(/\/$/, "")}`} />
+    <link rel="canonical" href={`https://darsh-archive.vercel.app${page.url.pathname === "/" ? "/" : page.url.pathname.replace(/\/$/, "")}`} />
 </svelte:head>
 
 <div id="app">

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://darsh.is-a.dev/sitemap.xml
+Sitemap: https://darsh-archive.vercel.app/sitemap.xml

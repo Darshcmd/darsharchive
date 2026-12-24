@@ -15,7 +15,7 @@ const config = {
     kit: {
         adapter: process.env.VERCEL
             ? adapter({
-                  runtime: "nodejs20.x",
+                  runtime: "nodejs22.x",
               })
             : adapterStatic({
                   pages: "build",
