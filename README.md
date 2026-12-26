@@ -1,9 +1,5 @@
 # Darsh Archive Portfolio
 
-This repo holds the source of the old portfolio, https://darsh-archive.vercel.app, and the built copy of the new one, https://darsh.is-a.dev. This is the trailer for the new one:
-
-https://github.com/user-attachments/assets/86370d97-6a99-48d3-9da1-47a9462e34f8
-
 
 ## Setup
 
